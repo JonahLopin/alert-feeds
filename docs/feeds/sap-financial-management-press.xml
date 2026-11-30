@@ -2,8 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:sap-financial-management-press</id>
   <title>SAP Financial Management press (site:news.sap.com)</title>
-  <updated>2026-11-27T21:23:32Z</updated>
+  <updated>2026-11-30T10:08:08Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/sap-financial-management-press.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:16805501630321400677</id>
+    <title>How SAP Is Helping Accelerate India's Growth</title>
+    <link href="https://news.sap.com/2026/11/how-sap-helps-accelerate-india-growth/" />
+    <published>2026-11-30T10:08:08Z</published>
+    <updated>2026-11-30T10:08:08Z</updated>
+    <summary>Its solutions help power some of the country's largest enterprises, public institutions, fastest-growing startups, and essential supply chains— ...</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:5369757306473464547</id>
     <title>Building Your First Agentic Use Case: New Whitepaper Offers a Road Map for Enterprise AI</title>
@@ -787,13 +795,5 @@
     <published>2026-10-22T03:36:32Z</published>
     <updated>2026-10-22T03:36:32Z</updated>
     <summary>Supply chain resilience cannot remain a contingency plan activated during crisis. It is a shift from visibility to coordinated action.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:1546828502689628390</id>
-    <title>SAP Announces Q3 2026 Results</title>
-    <link href="https://news.sap.com/2026/10/sap-announces-q3-2026-results/" />
-    <published>2026-10-22T03:36:32Z</published>
-    <updated>2026-10-22T03:36:32Z</updated>
-    <summary>WALLDORF — SAP SE (NYSE: SAP) today announced its financial results for the third quarter 2026. At a glance. Current cloud backlog of €24.1 billion, ...</summary>
   </entry>
 </feed>
