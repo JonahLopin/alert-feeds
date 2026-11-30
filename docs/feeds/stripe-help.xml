@@ -2,8 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:stripe-help</id>
   <title>Stripe help (site:docs.stripe.com)</title>
-  <updated>2026-11-27T16:07:30Z</updated>
+  <updated>2026-11-30T14:07:54Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/stripe-help.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:2374726491685666464</id>
+    <title>The Credit Balance Summary object | Stripe API Reference</title>
+    <link href="https://docs.stripe.com/api/billing/credit-balance-summary/object?api-version=2026-11-18.preview" />
+    <published>2026-11-30T14:07:54Z</published>
+    <updated>2026-11-30T14:07:54Z</updated>
+    <summary>Billing credit balance that is available for use by the customer. This is equal to ledger balance less any expired billing credits for which ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:1589057636914315503</id>
+    <title>The Business Profile object | Stripe API Reference</title>
+    <link href="https://docs.stripe.com/api/v2/network/business-profiles/object?api-version=2026-10-28.preview" />
+    <published>2026-11-30T14:07:54Z</published>
+    <updated>2026-11-30T14:07:54Z</updated>
+    <summary>idstring. The ID of the Stripe business profile; also known as the Network ID. · objectstring, value is "v2.network.business_profile" · brandingnullable ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:11078784993125785521</id>
+    <title>Customer Portal Sessions | Stripe API Reference</title>
+    <link href="https://docs.stripe.com/api/customer_portal/sessions?api-version=2026-11-18.preview" />
+    <published>2026-11-30T14:07:54Z</published>
+    <updated>2026-11-30T14:07:54Z</updated>
+    <summary>The Billing customer portal is a Stripe-hosted UI for subscription and billing management. A portal configuration describes the functionality and ...</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:3857605702310735743</id>
     <title>Collect customer names - Stripe Documentation</title>
@@ -779,29 +803,5 @@
     <published>2026-11-04T12:10:05Z</published>
     <updated>2026-11-04T12:10:05Z</updated>
     <summary>Start or resume a Stripe Atlas application for a Delaware C corporation or LLC from an AI assistant or terminal, then review and submit it in the ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:14734677653429115151</id>
-    <title>Set up future GoPay payments | Stripe Documentation</title>
-    <link href="https://docs.stripe.com/payments/gopay/set-up-future-payments?locale=en-GB" />
-    <published>2026-11-03T21:44:34Z</published>
-    <updated>2026-11-03T21:44:34Z</updated>
-    <summary>Save payment methods to a wallet to streamline future purchases; Collect surcharges after fulfilling a service. To collect payment method details and ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:13897162949436855216</id>
-    <title>Pricing - Stripe Documentation</title>
-    <link href="https://docs.stripe.com/global-payouts/supplemental-pricing-information?locale=en-GB" />
-    <published>2026-11-03T06:44:51Z</published>
-    <updated>2026-11-03T06:44:51Z</updated>
-    <summary>For each conversion, we apply the higher of the FX fee rates assigned to the two currencies, regardless of the direction of the conversion. For ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:7494452052391164506</id>
-    <title>GoPay Payments | Stripe Documentation</title>
-    <link href="https://docs.stripe.com/payments/gopay/accept-a-payment" />
-    <published>2026-11-02T16:44:12Z</published>
-    <updated>2026-11-02T16:44:12Z</updated>
-    <summary>GoPay is a digital wallet payment method in Indonesia. When paying with GoPay, customers authenticate and approve payments using the GoPay or the ...</summary>
   </entry>
 </feed>

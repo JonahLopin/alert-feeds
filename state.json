@@ -9874,6 +9874,12 @@
    "summary": "Update Checkout Session amounts in your Elements integration when customers change quantities, shipping, or discounts.",
    "title": "Dynamically update payment amounts with Elements | Stripe Documentation"
   },
+  "tag:google.com,2013:googlealerts/feed:11078784993125785521": {
+   "first_seen": "2026-11-30T14:07:54Z",
+   "link": "https://docs.stripe.com/api/customer_portal/sessions?api-version=2026-11-18.preview",
+   "summary": "The Billing customer portal is a Stripe-hosted UI for subscription and billing management. A portal configuration describes the functionality and ...",
+   "title": "Customer Portal Sessions | Stripe API Reference"
+  },
   "tag:google.com,2013:googlealerts/feed:11181571382661186532": {
    "first_seen": "2026-10-15T10:47:01Z",
    "link": "https://docs.stripe.com/tax/use-stripe-to-register/united-states",
@@ -10276,6 +10282,12 @@
    "summary": "Perform fulfillment only once per payment. Because of how this integration and the internet work, your fulfill_checkout function might be called ...",
    "title": "Fulfill orders | Stripe Documentation"
   },
+  "tag:google.com,2013:googlealerts/feed:1589057636914315503": {
+   "first_seen": "2026-11-30T14:07:54Z",
+   "link": "https://docs.stripe.com/api/v2/network/business-profiles/object?api-version=2026-10-28.preview",
+   "summary": "idstring. The ID of the Stripe business profile; also known as the Network ID. \u00b7 objectstring, value is \"v2.network.business_profile\" \u00b7 brandingnullable ...",
+   "title": "The Business Profile object | Stripe API Reference"
+  },
   "tag:google.com,2013:googlealerts/feed:15907664093028520986": {
    "first_seen": "2026-11-14T16:06:17Z",
    "link": "https://docs.stripe.com/payments/checkout/express-checkout-element",
@@ -10521,6 +10533,12 @@
    "link": "https://docs.stripe.com/api/tax/location/object?api-version=2026-09-30.endive",
    "summary": "Attributes \u00b7 idstring. Unique identifier for the object. \u00b7 objectstring, value is \"tax.location\" \u00b7 addressobject. An object representing the address of ...",
    "title": "The Tax location object | Stripe API Reference"
+  },
+  "tag:google.com,2013:googlealerts/feed:2374726491685666464": {
+   "first_seen": "2026-11-30T14:07:54Z",
+   "link": "https://docs.stripe.com/api/billing/credit-balance-summary/object?api-version=2026-11-18.preview",
+   "summary": "Billing credit balance that is available for use by the customer. This is equal to ledger balance less any expired billing credits for which ...",
+   "title": "The Credit Balance Summary object | Stripe API Reference"
   },
   "tag:google.com,2013:googlealerts/feed:2378811954673993430": {
    "first_seen": "2026-10-11T11:29:08Z",
