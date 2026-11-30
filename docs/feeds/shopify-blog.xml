@@ -2,8 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:shopify-blog</id>
   <title>Shopify blog (site:shopify.com/blog/)</title>
-  <updated>2026-11-29T15:23:30Z</updated>
+  <updated>2026-11-30T23:06:40Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/shopify-blog.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:10990745663512008643</id>
+    <title>Printful Shipping Times: How To Set Estimated Delivery Times (2026) - Shopify</title>
+    <link href="https://www.shopify.com/blog/printful-shipping-times" />
+    <published>2026-11-30T23:06:40Z</published>
+    <updated>2026-11-30T23:06:40Z</updated>
+    <summary>Learn how to provide your customers with delivery projections based on realistic estimates when selling print-on-demand products via Printful.</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:3523711567812347505</id>
     <title>https://www.shopify.com/blog/topics/marketing?syclid=dc5r0scpihkc73ba339g&amp;utm_campaign=UnlockedPresellers&amp;utm_content=MarketingToolsResources&amp;utm_medium=email&amp;utm_source=mozart&amp;utm_term=block1CTA&amp;page=2</title>
@@ -770,12 +778,5 @@
     <link href="https://www.shopify.com/blog/authors/brinda-gulati?country=us&amp;lang=en" />
     <published>2026-10-13T10:36:02Z</published>
     <updated>2026-10-13T10:36:02Z</updated>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:5377495412240647779</id>
-    <title>https://www.shopify.com/blog/topics/podcasts?region=canada&amp;page=2</title>
-    <link href="https://www.shopify.com/blog/topics/podcasts?region=canada&amp;page=2" />
-    <published>2026-10-12T09:38:51Z</published>
-    <updated>2026-10-12T09:38:51Z</updated>
   </entry>
 </feed>
