@@ -2,8 +2,24 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:stripe-help</id>
   <title>Stripe help (site:docs.stripe.com)</title>
-  <updated>2026-11-30T14:07:54Z</updated>
+  <updated>2026-12-03T16:51:23Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/stripe-help.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:9906894717758655181</id>
+    <title>Search records - Stripe Documentation</title>
+    <link href="https://docs.stripe.com/custom-objects/search" />
+    <published>2026-12-03T16:51:23Z</published>
+    <updated>2026-12-03T16:51:23Z</updated>
+    <summary>Search, filter, and sort custom object records for a selected schema version with operators tailored to different field types.</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:5745135730907701924</id>
+    <title>List Transactions | Stripe API Reference</title>
+    <link href="https://docs.stripe.com/api/v2/money-management/transactions/list?api-version=preview" />
+    <published>2026-12-03T16:51:23Z</published>
+    <updated>2026-12-03T16:51:23Z</updated>
+    <summary>Filter for Transactions created by a specific flow object. This filter only supports filtering by the flow object's ID, such as ibt_123 for an ...</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:2374726491685666464</id>
     <title>The Credit Balance Summary object | Stripe API Reference</title>
@@ -787,21 +803,5 @@
     <published>2026-11-04T18:43:24Z</published>
     <updated>2026-11-04T18:43:24Z</updated>
     <summary>Learn how authorizations, captures, refunds, and expirations on stablecoin-backed cards move funds onchain, which events Stripe and Bridge send, ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:13905572957933858474</id>
-    <title>Migrate from Managed Operations to retention rules | Stripe Documentation</title>
-    <link href="https://docs.stripe.com/billing/retention/migrate-from-managed-operations" />
-    <published>2026-11-04T18:43:24Z</published>
-    <updated>2026-11-04T18:43:24Z</updated>
-    <summary>Move your Managed Operations benefits messages, cancellation surveys, and retention offers to product loss messages, customer portal settings, ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:11187515741104359004</id>
-    <title>Prepare an Atlas application with an agent or CLI - Stripe Documentation</title>
-    <link href="https://docs.stripe.com/atlas/agents" />
-    <published>2026-11-04T12:10:05Z</published>
-    <updated>2026-11-04T12:10:05Z</updated>
-    <summary>Start or resume a Stripe Atlas application for a Delaware C corporation or LLC from an AI assistant or terminal, then review and submit it in the ...</summary>
   </entry>
 </feed>

@@ -2,8 +2,24 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:sap-financial-management-press</id>
   <title>SAP Financial Management press (site:news.sap.com)</title>
-  <updated>2026-12-02T14:37:30Z</updated>
+  <updated>2026-12-03T16:51:23Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/sap-financial-management-press.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:4736518281689065769</id>
+    <title>Colleagues on Four Paws: Assistance Dogs at SAP</title>
+    <link href="https://news.sap.com/2026/12/assistance-dogs-sap-workplace-colleagues-on-four-paws/" />
+    <published>2026-12-03T16:51:23Z</published>
+    <updated>2026-12-03T16:51:23Z</updated>
+    <summary>At first glance, Freya may simply look like a remarkably calm dog. She settles down while SAP employee Chris Lafleur works, accompanies him ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:11178526787592456819</id>
+    <title>Serica Energy Deploys SAP to Support its North Sea Acquisition Strategy</title>
+    <link href="https://news.sap.com/uk/2026/12/serica-energy-deploys-sap-to-support-its-north-sea-acquisition-strategy/" />
+    <published>2026-12-03T16:51:23Z</published>
+    <updated>2026-12-03T16:51:23Z</updated>
+    <summary>SAP have announced that Serica Energy, a leading UK independent oil and gas company, has deployed S/4HANA Private Cloud via RISE with SAP to move ...</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:17106829247949382021</id>
     <title>How AI Is Reshaping the SAP S/4HANA Journey</title>
@@ -782,19 +798,5 @@
     <published>2026-10-27T16:27:59Z</published>
     <updated>2026-10-27T16:27:59Z</updated>
     <summary>From SAP TechEd, SAP has announced a series of AI innovations that expands its portfolio for developers. Get all the news from the event.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:4041540453076705767</id>
-    <title>sap software - SAP News</title>
-    <link href="https://news.sap.com/australia/tag/sap-software/" />
-    <published>2026-10-26T22:10:41Z</published>
-    <updated>2026-10-26T22:10:41Z</updated>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:5643283865786986360</id>
-    <title>developers - SAP News</title>
-    <link href="https://news.sap.com/australia/tag/developers/" />
-    <published>2026-10-24T22:09:46Z</published>
-    <updated>2026-10-24T22:09:46Z</updated>
   </entry>
 </feed>

@@ -2,8 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:spoton-help</id>
   <title>SpotOn help (site:help.spoton.com)</title>
-  <updated>2026-11-22T13:05:47Z</updated>
+  <updated>2026-12-03T16:51:23Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/spoton-help.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:8603918746216551463</id>
+    <title>Start a Tab | SpotOn Restaurant BOH (RPOS)</title>
+    <link href="https://help.spoton.com/space/SK/5830967485" />
+    <published>2026-12-03T16:51:23Z</published>
+    <updated>2026-12-03T16:51:23Z</updated>
+    <summary>Overview. The Start a Tab feature in SpotOn Restaurant allows merchants to configure and manage tab settings through the Back of House (BOH).</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:316620757051109206</id>
     <title>Scheduled Orders | SpotOn Restaurant FOH (RPOS)</title>
