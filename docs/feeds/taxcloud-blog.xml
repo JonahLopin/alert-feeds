@@ -2,8 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:taxcloud-blog</id>
   <title>TaxCloud blog (site:taxcloud.com/blog/)</title>
-  <updated>2026-11-13T05:44:39Z</updated>
+  <updated>2026-12-04T09:05:47Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/taxcloud-blog.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:218600426498102640</id>
+    <title>New Tax Reporting Page: Review, Approve, &amp; Track Reports in TaxCloud</title>
+    <link href="https://taxcloud.com/blog/new-tax-reporting-page/" />
+    <published>2026-12-04T09:05:47Z</published>
+    <updated>2026-12-04T09:05:47Z</updated>
+    <summary>Take the guesswork out reports and filing. Review, approve, and track every state report with the new Tax Reporting page.</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:1698729648714583164</id>
     <title>TaxCloud Now Integrates With NetSuite Legacy Tax</title>

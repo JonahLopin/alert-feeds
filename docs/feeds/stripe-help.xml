@@ -2,8 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:stripe-help</id>
   <title>Stripe help (site:docs.stripe.com)</title>
-  <updated>2026-12-03T16:51:23Z</updated>
+  <updated>2026-12-04T09:05:47Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/stripe-help.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:9999654419663251258</id>
+    <title>Payment compliance and security | Stripe Documentation</title>
+    <link href="https://docs.stripe.com/payments/compliance-and-security" />
+    <published>2026-12-04T09:05:47Z</published>
+    <updated>2026-12-04T09:05:47Z</updated>
+    <summary>Find guides to Strong Customer Authentication, 3D Secure integrations and exemptions, card network authentication results, ...</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:9906894717758655181</id>
     <title>Search records - Stripe Documentation</title>
@@ -795,13 +803,5 @@
     <published>2026-11-04T18:43:24Z</published>
     <updated>2026-11-04T18:43:24Z</updated>
     <summary>Compare Bridge wallets, non-custodial wallets, and Stripe financial accounts as funding sources for stablecoin-backed cards, ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:14259614668874529400</id>
-    <title>Authorizations and webhooks for stablecoin-backed cards - Stripe Documentation</title>
-    <link href="https://docs.stripe.com/issuing/stablecoin-cards/authorizations" />
-    <published>2026-11-04T18:43:24Z</published>
-    <updated>2026-11-04T18:43:24Z</updated>
-    <summary>Learn how authorizations, captures, refunds, and expirations on stablecoin-backed cards move funds onchain, which events Stripe and Bridge send, ...</summary>
   </entry>
 </feed>

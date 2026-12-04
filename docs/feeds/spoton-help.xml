@@ -2,8 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:spoton-help</id>
   <title>SpotOn help (site:help.spoton.com)</title>
-  <updated>2026-12-03T16:51:23Z</updated>
+  <updated>2026-12-04T09:05:47Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/spoton-help.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:3064548885408463000</id>
+    <title>Connect your accounting system | SpotOn Dashboard</title>
+    <link href="https://help.spoton.com/space/SK/5832343554" />
+    <published>2026-12-04T09:05:47Z</published>
+    <updated>2026-12-04T09:05:47Z</updated>
+    <summary>You use QuickBooks Online, QuickBooks Desktop, Xero, or Restaurant365. You're an admin in your accounting system. Not an admin? You can send the setup ...</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:8603918746216551463</id>
     <title>Start a Tab | SpotOn Restaurant BOH (RPOS)</title>

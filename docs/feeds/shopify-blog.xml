@@ -2,8 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:shopify-blog</id>
   <title>Shopify blog (site:shopify.com/blog/)</title>
-  <updated>2026-12-03T16:51:23Z</updated>
+  <updated>2026-12-04T09:05:47Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/shopify-blog.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:8004101058867684602</id>
+    <title>https://www.shopify.com/blog/authors/shuang-esther-shan?page=after%3AeyJsYXN0X2lkIjo1NTU1OTg3NDE1MzgsImxhc3RfdmFsdWUiOjE2MTg4ODk0MDAwMDAsIm9mZnNldCI6NDl9</title>
+    <link href="https://www.shopify.com/blog/authors/shuang-esther-shan?page=after%3AeyJsYXN0X2lkIjo1NTU1OTg3NDE1MzgsImxhc3RfdmFsdWUiOjE2MTg4ODk0MDAwMDAsIm9mZnNldCI6NDl9" />
+    <published>2026-12-04T09:05:47Z</published>
+    <updated>2026-12-04T09:05:47Z</updated>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:13969219896680804261</id>
     <title>https://www.shopify.com/blog/topics/find-an-idea?syclid=dc7tbp4shols738s41bg&amp;utm_campaign=60DayNurture&amp;utm_medium=email&amp;utm_source=mozart&amp;page=2</title>
@@ -770,13 +777,5 @@
     <link href="https://www.shopify.com/blog/authors/brinda-gulati?page=after%3AeyJsYXN0X2lkIjo1NjExOTkwMjIxMTQsImxhc3RfdmFsdWUiOjE3MTk2MDQyMjIwMDAsIm9mZnNldCI6NDl9" />
     <published>2026-10-16T19:43:30Z</published>
     <updated>2026-10-16T19:43:30Z</updated>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:16062667820499038926</id>
-    <title>Shopify Retail Roundup (September 2026 - v11.15 &amp; 11.16)</title>
-    <link href="https://www.shopify.com/blog/shopify-retail-roundup-september-2026-v11-15-11-16" />
-    <published>2026-10-15T09:48:14Z</published>
-    <updated>2026-10-15T09:48:14Z</updated>
-    <summary>Stay informed on the latest Shopify POS updates designed to help your retail business grow. POS App Version 11.15 &amp; 11.16.</summary>
   </entry>
 </feed>
