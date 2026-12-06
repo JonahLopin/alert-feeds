@@ -2,8 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:stripe-help</id>
   <title>Stripe help (site:docs.stripe.com)</title>
-  <updated>2026-12-06T00:12:25Z</updated>
+  <updated>2026-12-06T16:47:55Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/stripe-help.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:9717215581084366968</id>
+    <title>PaymentMethodMessagingElem...</title>
+    <link href="https://docs.stripe.com/js/react_stripe_js/elements/other/payment_method_messaging_element?__=&amp;__+hssc=87732103.2.1429371502578&amp;__hsfp=3071927421&amp;__hssc=259582869.1.1585612800160&amp;__hstc=259582869.c4a577029c49e44b73bd3bee6fa38565.1585612800157.1585612800158.1585612800159.1&amp;__previewld=" />
+    <published>2026-12-06T16:47:55Z</published>
+    <updated>2026-12-06T16:47:55Z</updated>
+    <summary>PaymentMethodMessagingElement · id string. Sets the DOM id attribute on the rendered Element container. · className string. Applies custom CSS classes ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:7267722323468753539</id>
+    <title>useCheckout - Stripe JS Reference</title>
+    <link href="https://docs.stripe.com/js/react_stripe_js/checkout_form/use_checkout?type=contactDetailsElement" />
+    <published>2026-12-06T16:47:55Z</published>
+    <updated>2026-12-06T16:47:55Z</updated>
+    <summary>The ID of the Checkout Session. billingAddress nullable object. Billing details of the Customer.</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:16402807602352851282</id>
+    <title>CardElement - Stripe JS Reference</title>
+    <link href="https://docs.stripe.com/js/react_stripe_js/elements/other/card_element?__hsfp=2360849794&amp;__hssc=106715356.1.1657929600448&amp;__hstc=106715356.9b372105310aa9088ca8a0fedd073cda.1657929600445.1657929600446.1657929600447.1&amp;__previewId=&amp;__previewld=" />
+    <published>2026-12-06T16:47:55Z</published>
+    <updated>2026-12-06T16:47:55Z</updated>
+    <summary>Applies custom CSS classes to the Element container. options object. Options for creating a card element.</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:6083754724592797816</id>
     <title>Growth signals | Stripe Documentation</title>
@@ -779,29 +803,5 @@
     <published>2026-11-04T18:43:24Z</published>
     <updated>2026-11-04T18:43:24Z</updated>
     <summary>Use the Stripe Dashboard to manage W-8 and W-9 tax form collection, choose which connected accounts to collect from, and request forms from your ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:6303201195354843856</id>
-    <title>Spending restrictions and limits for stablecoin-backed cards - Stripe Documentation</title>
-    <link href="https://docs.stripe.com/issuing/stablecoin-cards/spending-restrictions" />
-    <published>2026-11-04T18:43:24Z</published>
-    <updated>2026-11-04T18:43:24Z</updated>
-    <summary>Review the blocked and limited merchant categories, default spending limits, and velocity controls that apply to every stablecoin-backed card ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:5729179025918010500</id>
-    <title>UnionPay | Stripe Documentation</title>
-    <link href="https://docs.stripe.com/payments/unionpay" />
-    <published>2026-11-04T18:43:24Z</published>
-    <updated>2026-11-04T18:43:24Z</updated>
-    <summary>Learn about UnionPay card acceptance and the business locations, web integrations, and limitations for UnionPay payments through Apple Pay.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:431313021061075470</id>
-    <title>Let customers pause subscriptions in the customer portal - Stripe Documentation</title>
-    <link href="https://docs.stripe.com/customer-management/pause-subscriptions" />
-    <published>2026-11-04T18:43:24Z</published>
-    <updated>2026-11-04T18:43:24Z</updated>
-    <summary>When a subscription pauses, its status changes to paused , and Stripe stops generating invoices and advancing billing periods until it resumes. This ...</summary>
   </entry>
 </feed>

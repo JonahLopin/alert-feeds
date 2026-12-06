@@ -11338,6 +11338,12 @@
    "summary": "idstring. Unique identifier for the object. \u00b7 objectstring, value is \"tax.calculation_line_item\" \u00b7 amountinteger. The line item amount in the smallest ...",
    "title": "The Tax Calculation Line Item object | Stripe API Reference"
   },
+  "tag:google.com,2013:googlealerts/feed:16402807602352851282": {
+   "first_seen": "2026-12-06T16:47:55Z",
+   "link": "https://docs.stripe.com/js/react_stripe_js/elements/other/card_element?__hsfp=2360849794&__hssc=106715356.1.1657929600448&__hstc=106715356.9b372105310aa9088ca8a0fedd073cda.1657929600445.1657929600446.1657929600447.1&__previewId=&__previewld=",
+   "summary": "Applies custom CSS classes to the Element container. options object. Options for creating a card element.",
+   "title": "CardElement - Stripe JS Reference"
+  },
   "tag:google.com,2013:googlealerts/feed:16429654010882360719": {
    "first_seen": "2026-10-15T10:47:01Z",
    "link": "https://docs.stripe.com/payments/accept-a-payment-intent-first",
@@ -11896,6 +11902,12 @@
    "summary": "An InboundTransferMandate represents Stripe's authorization to debit a merchant's external bank account (v2 credential) on their behalf. ... Need help?",
    "title": "Inbound Transfer Mandates | Stripe API Reference"
   },
+  "tag:google.com,2013:googlealerts/feed:7267722323468753539": {
+   "first_seen": "2026-12-06T16:47:55Z",
+   "link": "https://docs.stripe.com/js/react_stripe_js/checkout_form/use_checkout?type=contactDetailsElement",
+   "summary": "The ID of the Checkout Session. billingAddress nullable object. Billing details of the Customer.",
+   "title": "useCheckout - Stripe JS Reference"
+  },
   "tag:google.com,2013:googlealerts/feed:7299100348183929988": {
    "first_seen": "2026-11-11T17:44:53Z",
    "link": "https://docs.stripe.com/api/customer_portal/configurations/object?api-version=2026-10-28.preview",
@@ -12081,6 +12093,12 @@
    "link": "https://docs.stripe.com/global-payouts/recipient-countries",
    "summary": "Global Payouts supports recipients in the countries and currencies on this page. This list applies to all supported sender countries (US and UK).",
    "title": "Supported recipient countries - Stripe Documentation"
+  },
+  "tag:google.com,2013:googlealerts/feed:9717215581084366968": {
+   "first_seen": "2026-12-06T16:47:55Z",
+   "link": "https://docs.stripe.com/js/react_stripe_js/elements/other/payment_method_messaging_element?__=&__+hssc=87732103.2.1429371502578&__hsfp=3071927421&__hssc=259582869.1.1585612800160&__hstc=259582869.c4a577029c49e44b73bd3bee6fa38565.1585612800157.1585612800158.1585612800159.1&__previewld=",
+   "summary": "PaymentMethodMessagingElement \u00b7 id string. Sets the DOM id attribute on the rendered Element container. \u00b7 className string. Applies custom CSS classes ...",
+   "title": "PaymentMethodMessagingElem..."
   },
   "tag:google.com,2013:googlealerts/feed:9752497154821447430": {
    "first_seen": "2026-11-04T18:43:24Z",
