@@ -2,8 +2,88 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:stripe-help</id>
   <title>Stripe help (site:docs.stripe.com)</title>
-  <updated>2026-12-04T09:05:47Z</updated>
+  <updated>2026-12-06T00:12:25Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/stripe-help.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:6083754724592797816</id>
+    <title>Growth signals | Stripe Documentation</title>
+    <link href="https://docs.stripe.com/signals/growth-signals" />
+    <published>2026-12-06T00:12:25Z</published>
+    <updated>2026-12-06T00:12:25Z</updated>
+    <summary>Request user affinity and buyer classification signals, use the results to choose a free trial, and report the outcome to Stripe.</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:5234231607792039949</id>
+    <title>Availability and pricing | Stripe Documentation</title>
+    <link href="https://docs.stripe.com/treasury/convert-funds/availability" />
+    <published>2026-12-06T00:12:25Z</published>
+    <updated>2026-12-06T00:12:25Z</updated>
+    <summary>Pricing depends on the currencies you convert from and to. Stripe applies the higher applicable currency conversion rate for the currency pair.</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:3963751773635852891</id>
+    <title>Use Plaid processor tokens with ACH Direct Debit - Stripe Documentation</title>
+    <link href="https://docs.stripe.com/payments/ach-direct-debit/plaid-processor-token-integration" />
+    <published>2026-12-06T00:12:25Z</published>
+    <updated>2026-12-06T00:12:25Z</updated>
+    <summary>Learn how to create a Plaid processor token and use it with Stripe APIs to create a US bank account PaymentMethod, confirm a PaymentIntent, ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:3900194402034804456</id>
+    <title>User buyer classification | Stripe Documentation</title>
+    <link href="https://docs.stripe.com/signals/growth-signals/user-buyer-classification" />
+    <published>2026-12-06T00:12:25Z</published>
+    <updated>2026-12-06T00:12:25Z</updated>
+    <summary>The user_buyer_classification signal estimates how likely a US-based Link customer is to be buying on behalf of a business.</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:17753286013777236392</id>
+    <title>Manage tax certificates - Stripe Documentation</title>
+    <link href="https://docs.stripe.com/tax/certificates" />
+    <published>2026-12-06T00:12:25Z</published>
+    <updated>2026-12-06T00:12:25Z</updated>
+    <summary>Upload exemption and resale certificates and attach them to customer tax exemptions through the API.</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:17238190241221860683</id>
+    <title>Import data from Google Cloud Storage - Stripe Documentation</title>
+    <link href="https://docs.stripe.com/data/import-external-data/connectors/gcs" />
+    <published>2026-12-06T00:12:25Z</published>
+    <updated>2026-12-06T00:12:25Z</updated>
+    <summary>Import CSV, TSV, JSON, and JSON Lines files from a Google Cloud Storage bucket by granting Stripe read access. Stripe checks for files to import ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:1660910899281810766</id>
+    <title>Handle duplicate snapshot and thin events - Stripe Documentation</title>
+    <link href="https://docs.stripe.com/webhooks/thin-event-idempotency" />
+    <published>2026-12-06T00:12:25Z</published>
+    <updated>2026-12-06T00:12:25Z</updated>
+    <summary>Example handlers that deduplicate a snapshot event and its thin event with one shared key, plus one SQLite table you can replace with your own ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:15259432713762120282</id>
+    <title>Switch to Plaid processor tokens - Stripe Documentation</title>
+    <link href="https://docs.stripe.com/payments/ach-direct-debit/plaid-processor-token-migration" />
+    <published>2026-12-06T00:12:25Z</published>
+    <updated>2026-12-06T00:12:25Z</updated>
+    <summary>Update your Plaid integration to use processor tokens instead of Stripe bank account tokens.</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:12774577814498517666</id>
+    <title>Use a Stripe API key with Metronome</title>
+    <link href="https://docs.stripe.com/billing/secret-keys" />
+    <published>2026-12-06T00:12:25Z</published>
+    <updated>2026-12-06T00:12:25Z</updated>
+    <summary>Authenticate Metronome API requests using your existing Stripe secret key. · Before you begin · Choose a sandbox key · Make a request · Go live · See also.</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:11776459055914989165</id>
+    <title>User affinity | Stripe Documentation</title>
+    <link href="https://docs.stripe.com/signals/growth-signals/user-affinity" />
+    <published>2026-12-06T00:12:25Z</published>
+    <updated>2026-12-06T00:12:25Z</updated>
+    <summary>The user_affinity signal estimates how favorably a US-based Link customer views the products and services your business offers (their “affinity” ...</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:9999654419663251258</id>
     <title>Payment compliance and security | Stripe Documentation</title>
@@ -723,85 +803,5 @@
     <published>2026-11-04T18:43:24Z</published>
     <updated>2026-11-04T18:43:24Z</updated>
     <summary>When a subscription pauses, its status changes to paused , and Stripe stops generating invoices and advancing billing periods until it resumes. This ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:4031576726200630501</id>
-    <title>How connected accounts submit W-8 and W-9 forms - Stripe Documentation</title>
-    <link href="https://docs.stripe.com/connect/w8-w9-tax-forms/connected-accounts" />
-    <published>2026-11-04T18:43:24Z</published>
-    <updated>2026-11-04T18:43:24Z</updated>
-    <summary>When you request W-8 or W-9 forms from your connected accounts, be prepared to help them submit the correct form successfully.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:2479957278643182635</id>
-    <title>Onboard and launch a stablecoin-backed card program - Stripe Documentation</title>
-    <link href="https://docs.stripe.com/issuing/stablecoin-cards/onboarding" />
-    <published>2026-11-04T18:43:24Z</published>
-    <updated>2026-11-04T18:43:24Z</updated>
-    <summary>Understand how onboarding works for a stablecoin-backed card program, from signing the program addendum through production testing and launch to ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:2394916528852222779</id>
-    <title>Test stablecoin-backed cards - Stripe Documentation</title>
-    <link href="https://docs.stripe.com/issuing/stablecoin-cards/testing" />
-    <published>2026-11-04T18:43:24Z</published>
-    <updated>2026-11-04T18:43:24Z</updated>
-    <summary>Set up connected Stripe and Bridge sandboxes, fund test wallets on testnets, and simulate authorizations for stablecoin-backed cards.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:18104268077476516057</id>
-    <title>Manage your stablecoin-backed card program - Stripe Documentation</title>
-    <link href="https://docs.stripe.com/issuing/stablecoin-cards/manage" />
-    <published>2026-11-04T18:43:24Z</published>
-    <updated>2026-11-04T18:43:24Z</updated>
-    <summary>Learn how to generate statements with Bridge, handle complaints, use the Stripe and Bridge dashboards, and support cardholders in a ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:17825622934416249447</id>
-    <title>Manage W-8 and W-9 form requests | Stripe Documentation</title>
-    <link href="https://docs.stripe.com/connect/w8-w9-tax-forms/manage" />
-    <published>2026-11-04T18:43:24Z</published>
-    <updated>2026-11-04T18:43:24Z</updated>
-    <summary>Look up connected accounts by W-8 and W-9 form status, withdraw form requests, download and export submitted forms, and track request jobs from ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:17180853429304629238</id>
-    <title>How remittance works | Stripe Documentation</title>
-    <link href="https://docs.stripe.com/tax/remittance" />
-    <published>2026-11-04T18:43:24Z</published>
-    <updated>2026-11-04T18:43:24Z</updated>
-    <summary>Learn how collected tax moves through your Stripe balance, how to remit it, and how a tax account sets aside and funds payments for supported ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:16679459544106686597</id>
-    <title>Holds for reserves and fees | Stripe Documentation</title>
-    <link href="https://docs.stripe.com/issuing/bridge-stablecoin-cards/hold-details" />
-    <published>2026-11-04T18:43:24Z</published>
-    <updated>2026-11-04T18:43:24Z</updated>
-    <summary>Stablecoin-backed card programs move funds out of the cardholder's wallet upon authorization, before the transaction settles.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:1605661075300857468</id>
-    <title>How Stripe, Bridge, and Privy work together</title>
-    <link href="https://docs.stripe.com/issuing/stablecoin-cards/how-it-works" />
-    <published>2026-11-04T18:43:24Z</published>
-    <updated>2026-11-04T18:43:24Z</updated>
-    <summary>Stripe issues and processes cards, while Bridge verifies cardholders and moves funds from the linked wallets. You can fund cards with a Bridge wallet, ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:15731290668881411009</id>
-    <title>Migrate a card payments integration from the legacy Cards or Sources APIs</title>
-    <link href="https://docs.stripe.com/payments/payment-methods/migrate-from-legacy-cards-sources" />
-    <published>2026-11-04T18:43:24Z</published>
-    <updated>2026-11-04T18:43:24Z</updated>
-    <summary>Learn how to migrate from using the Charges, Tokens, and Cards or Sources APIs to using the Payment Methods and Payment Intents APIs.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:14671636141904895279</id>
-    <title>Choose a funding strategy for stablecoin-backed cards - Stripe Documentation</title>
-    <link href="https://docs.stripe.com/issuing/stablecoin-cards/funding-strategies" />
-    <published>2026-11-04T18:43:24Z</published>
-    <updated>2026-11-04T18:43:24Z</updated>
-    <summary>Compare Bridge wallets, non-custodial wallets, and Stripe financial accounts as funding sources for stablecoin-backed cards, ...</summary>
   </entry>
 </feed>

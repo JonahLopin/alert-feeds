@@ -2,8 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:sap-financial-management-press</id>
   <title>SAP Financial Management press (site:news.sap.com)</title>
-  <updated>2026-12-04T18:05:51Z</updated>
+  <updated>2026-12-06T00:12:25Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/sap-financial-management-press.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:16680279897884989911</id>
+    <title>Smarter Itineraries can Keep Year-end Travel Burnout at Bay, says Corporate Traveller</title>
+    <link href="https://news.sap.com/africa/2026/12/smarter-itineraries-can-keep-year-end-travel-burnout-at-bay-says-corporate-traveller/" />
+    <published>2026-12-06T00:12:25Z</published>
+    <updated>2026-12-06T00:12:25Z</updated>
+    <summary>The eighth annual SAP Concur Global Business Travel Survey of 3300 business travellers across 21 markets found that 93% say work trips benefit ...</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:2211413548132292633</id>
     <title>RK Rose+Krieger Breaks the Product Lifecycle Mold with SAP Cloud ERP</title>
@@ -790,13 +798,5 @@
     <published>2026-10-27T16:27:59Z</published>
     <updated>2026-10-27T16:27:59Z</updated>
     <summary>SAP Empowers AI Developers to Build What Matters and Turn Intent into Autonomous Execution. by SAP News. October 27, 2026.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:4387826582860149279</id>
-    <title>From Orbit to Enterprise: The Next Tabular AI Frontier for SAP and HPE</title>
-    <link href="https://news.sap.com/2026/10/sap-hpe-orbit-to-enterprise-next-tabular-ai-frontier/" />
-    <published>2026-10-27T16:27:59Z</published>
-    <updated>2026-10-27T16:27:59Z</updated>
-    <summary>Today, SAP announced the planned deployment of SAP-RPT, our tabular AI foundation model, on HPE Spaceborne Computer-2 aboard the International ...</summary>
   </entry>
 </feed>
