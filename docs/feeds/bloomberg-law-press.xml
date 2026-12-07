@@ -2,8 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:bloomberg-law-press</id>
   <title>Bloomberg Law press (site:news.bloomberglaw.com/business-and-practice/)</title>
-  <updated>2026-12-06T00:12:25Z</updated>
+  <updated>2026-12-07T04:19:04Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/bloomberg-law-press.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:5693790094667354304</id>
+    <title>NSA Mulls Curbs on AI-Powered Cryptography Work, Reuters Says - Bloomberg Law News</title>
+    <link href="https://news.bloomberglaw.com/business-and-practice/nsa-mulls-curbs-on-ai-powered-cryptography-work-reuters-says" />
+    <published>2026-12-07T04:19:04Z</published>
+    <updated>2026-12-07T04:19:04Z</updated>
+    <summary>The US National Security Agency is weighing sweeping restrictions on AI-powered cryptography research by AI companies, Reuters reported, ...</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:2104634440813192842</id>
     <title>FBI Warns AI Is Helping Hackers Automate Attacks on US Targets - Bloomberg Law News</title>
@@ -795,13 +803,5 @@
     <published>2026-12-01T17:29:06Z</published>
     <updated>2026-12-01T17:29:06Z</updated>
     <summary>Gregory Jaske joined Haynes Boone as a partner in its real estate and data centers and digital infrastructure practice groups in New York, ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:3460726557010646244</id>
-    <title>Costco Succeeds in Getting Golf-Patent Case Sent to Arbitration - Bloomberg Law News</title>
-    <link href="https://news.bloomberglaw.com/business-and-practice/costco-succeeds-in-getting-golf-patent-case-sent-to-arbitration" />
-    <published>2026-12-01T17:29:06Z</published>
-    <updated>2026-12-01T17:29:06Z</updated>
-    <summary>A patent dipsute between Costco Wholesale Corp. and its one-time supplier of golf merchandise must go to arbitration under an agreement the ...</summary>
   </entry>
 </feed>
