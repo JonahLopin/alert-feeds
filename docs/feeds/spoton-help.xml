@@ -2,8 +2,24 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:spoton-help</id>
   <title>SpotOn help (site:help.spoton.com)</title>
-  <updated>2026-12-04T09:05:47Z</updated>
+  <updated>2026-12-08T16:12:17Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/spoton-help.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:11605868810061813480</id>
+    <title>Employee Closeouts | SpotOn Dashboard (RPOS)</title>
+    <link href="https://help.spoton.com/space/SK/5842337798" />
+    <published>2026-12-08T16:12:17Z</published>
+    <updated>2026-12-08T16:12:17Z</updated>
+    <summary>Overview. See every employee and team closeout in one list in SpotOn Dashboard. You can check cash, tips and sales for any shift, ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:10640482714655959085</id>
+    <title>Virtual Terminal Settings - SpotOn Knowledge Base</title>
+    <link href="https://help.spoton.com/space/SK/5841813702" />
+    <published>2026-12-08T16:12:17Z</published>
+    <updated>2026-12-08T16:12:17Z</updated>
+    <summary>Invoice Defaults. 1. Taxes and Fees. Use this tab to set up default transaction charges across your Virtual Terminal, Terminal ...</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:3064548885408463000</id>
     <title>Connect your accounting system | SpotOn Dashboard</title>
