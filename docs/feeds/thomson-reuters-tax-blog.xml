@@ -2,8 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:thomson-reuters-tax-blog</id>
   <title>Thomson Reuters Tax blog (site:tax.thomsonreuters.com/blog/)</title>
-  <updated>2026-12-06T07:44:59Z</updated>
+  <updated>2026-12-08T04:47:50Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/thomson-reuters-tax-blog.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:3189822414447460691</id>
+    <title>OBBBA FAQ: Quick answers for tax professionals - Thomson Reuters</title>
+    <link href="https://tax.thomsonreuters.com/blog/obbba-faq-quick-answers-for-tax-professionals/" />
+    <published>2026-12-08T04:47:50Z</published>
+    <updated>2026-12-08T04:47:50Z</updated>
+    <summary>IRS guidance is uneven. Some provisions have final regulations, the overtime deduction has only an IRS notice and FAQ, and a few questions have no ...</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:1454184836167476846</id>
     <title>Managing OBBBA state tax conformity in tax software - Thomson Reuters</title>
@@ -258,21 +266,5 @@
     <published>2026-10-16T05:47:07Z</published>
     <updated>2026-10-16T05:47:07Z</updated>
     <summary>Artificial intelligence is quickly becoming part of the audit profession. From research and document review to risk assessment and data analysis, ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:3045431209761716057</id>
-    <title>Why cheap AI for tax work costs more than you think</title>
-    <link href="https://tax.thomsonreuters.com/blog/why-cheap-ai-for-tax-work-costs-more-than-you-think/" />
-    <published>2026-10-09T04:14:48Z</published>
-    <updated>2026-10-09T04:14:48Z</updated>
-    <summary>Understand the hidden costs of free AI tools in tax research, from costly rework and compliance risks to increased liability exposure.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:10456148165870573800</id>
-    <title>What is the BIS 50% rule? A trade compliance guide - Thomson Reuters</title>
-    <link href="https://tax.thomsonreuters.com/blog/bis-50-rule-trade-compliance-guide/" />
-    <published>2026-10-09T04:14:48Z</published>
-    <updated>2026-10-09T04:14:48Z</updated>
-    <summary>What is the BIS 50% rule? Learn how the Affiliates Rule shifts export-control screening from name-based checks to ownership-based assessments, ...</summary>
   </entry>
 </feed>
