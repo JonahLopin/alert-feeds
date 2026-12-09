@@ -2,8 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:stripe-help</id>
   <title>Stripe help (site:docs.stripe.com)</title>
-  <updated>2026-12-06T16:47:55Z</updated>
+  <updated>2026-12-09T01:55:15Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/stripe-help.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:12948606058190200133</id>
+    <title>Advanced fraud detection | Stripe Documentation</title>
+    <link href="https://docs.stripe.com/risk/fraud/advanced-fraud-detection" />
+    <published>2026-12-09T01:55:15Z</published>
+    <updated>2026-12-09T01:55:15Z</updated>
+    <summary>Stripe users can decide to disable the collection of advanced fraud detection risk factors on their own websites and apps. Doing so increases their ...</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:9717215581084366968</id>
     <title>PaymentMethodMessagingElem...</title>
@@ -795,13 +803,5 @@
     <published>2026-11-04T18:43:24Z</published>
     <updated>2026-11-04T18:43:24Z</updated>
     <summary>Understand how Stripe card contracts set up programs, scope wallet approvals to a single program, and move funds only to a secure Stripe wallet ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:7350470792851609152</id>
-    <title>Enable W-8 and W-9 collection | Stripe Documentation</title>
-    <link href="https://docs.stripe.com/connect/enable-w8-w9-tax-forms" />
-    <published>2026-11-04T18:43:24Z</published>
-    <updated>2026-11-04T18:43:24Z</updated>
-    <summary>Use the Stripe Dashboard to manage W-8 and W-9 tax form collection, choose which connected accounts to collect from, and request forms from your ...</summary>
   </entry>
 </feed>
