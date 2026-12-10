@@ -2,8 +2,40 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:stripe-help</id>
   <title>Stripe help (site:docs.stripe.com)</title>
-  <updated>2026-12-09T01:55:15Z</updated>
+  <updated>2026-12-10T05:04:42Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/stripe-help.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:4516674817438288094</id>
+    <title>Use Stripe Tax with machine payments</title>
+    <link href="https://docs.stripe.com/payments/machine/mpp/tax" />
+    <published>2026-12-10T05:04:42Z</published>
+    <updated>2026-12-10T05:04:42Z</updated>
+    <summary>Learn how to collect customer addresses, create tax calculations, and record transactions with Stripe Tax on machine-payable endpoints.</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:2949600306721108604</id>
+    <title>Stripe Tax for Campfire</title>
+    <link href="https://docs.stripe.com/use-stripe-apps/campfire" />
+    <published>2026-12-10T05:04:42Z</published>
+    <updated>2026-12-10T05:04:42Z</updated>
+    <summary>Learn how to connect your Campfire workspace, assign product tax codes, and set customer tax exemptions.</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:2936142120250135875</id>
+    <title>Alipay+ payments | Stripe Documentation</title>
+    <link href="https://docs.stripe.com/payments/alipay-plus" />
+    <published>2026-12-10T05:04:42Z</published>
+    <updated>2026-12-10T05:04:42Z</updated>
+    <summary>Learn about Alipay+ wallet acceptance, eligibility, capabilities, and refunds for in-person payments on Terminal.</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:15524433739068865251</id>
+    <title>Agentic tokens | Stripe Documentation</title>
+    <link href="https://docs.stripe.com/agentic-commerce/concepts/agentic-tokens" />
+    <published>2026-12-10T05:04:42Z</published>
+    <updated>2026-12-10T05:04:42Z</updated>
+    <summary>An agentic token is bound to the agent platform that requested it. Stripe enrolls the card on its first use by your agent. For later SPTs using the ...</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:12948606058190200133</id>
     <title>Advanced fraud detection | Stripe Documentation</title>
@@ -771,37 +803,5 @@
     <published>2026-11-05T20:45:00Z</published>
     <updated>2026-11-05T20:45:00Z</updated>
     <summary>An approval request represents a pending action that requires review before execution. Learn more about calling API v2 endpoints. Was this section ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:4041597582483389096</id>
-    <title>Save Australia BECS Direct Debit details for future payments | Stripe Documentation</title>
-    <link href="https://docs.stripe.com/payments/au-becs-debit/set-up-payment?payment-ui=direct-api" />
-    <published>2026-11-05T15:44:05Z</published>
-    <updated>2026-11-05T15:44:05Z</updated>
-    <summary>This guide shows you how to build and manage your own setup form. You use the Australia Bank Account Element to collect the BSB number and account ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:9752497154821447430</id>
-    <title>Manage disputes through pre-arbitration and - Stripe Documentation</title>
-    <link href="https://docs.stripe.com/disputes/arbitration" />
-    <published>2026-11-04T18:43:24Z</published>
-    <updated>2026-11-04T18:43:24Z</updated>
-    <summary>Visa non-fraud and Mastercard: The issuing bank elevates the case to the card network for a final, binding decision. Issuers have a finite window (10 ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:9423302477549010415</id>
-    <title>Set up non-custodial wallet approvals - Stripe Documentation</title>
-    <link href="https://docs.stripe.com/issuing/bridge-stablecoin-cards/noncustodial-wallets" />
-    <published>2026-11-04T18:43:24Z</published>
-    <updated>2026-11-04T18:43:24Z</updated>
-    <summary>Submit an onchain token approval for the Stripe card contract on Solana or EVM chains, so that cards linked to a non-custodial wallet can spend ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:8368935378441874260</id>
-    <title>Card contract architecture and security | Stripe Documentation</title>
-    <link href="https://docs.stripe.com/issuing/bridge-stablecoin-cards/contract-security" />
-    <published>2026-11-04T18:43:24Z</published>
-    <updated>2026-11-04T18:43:24Z</updated>
-    <summary>Understand how Stripe card contracts set up programs, scope wallet approvals to a single program, and move funds only to a secure Stripe wallet ...</summary>
   </entry>
 </feed>
