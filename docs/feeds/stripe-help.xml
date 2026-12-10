@@ -2,8 +2,40 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:stripe-help</id>
   <title>Stripe help (site:docs.stripe.com)</title>
-  <updated>2026-12-10T05:04:42Z</updated>
+  <updated>2026-12-10T20:58:01Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/stripe-help.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:17569514546234401513</id>
+    <title>Configure account Dashboards - Stripe Documentation</title>
+    <link href="https://docs.stripe.com/connect/account-dashboards" />
+    <published>2026-12-10T20:58:01Z</published>
+    <updated>2026-12-10T20:58:01Z</updated>
+    <summary>Compare full, Express, and no Stripe Dashboard access, and learn how to offer Stripe features on your platform with Connect embedded components.</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:16118667713482218466</id>
+    <title>Connect integration fundamentals | Stripe Documentation</title>
+    <link href="https://docs.stripe.com/connect/integration-fundamentals" />
+    <published>2026-12-10T20:58:01Z</published>
+    <updated>2026-12-10T20:58:01Z</updated>
+    <summary>Learn how account configuration, API requests, event destinations, and sandbox testing work in a Connect integration.</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:15444236556232686929</id>
+    <title>Manage your Connect platform - Stripe Documentation</title>
+    <link href="https://docs.stripe.com/connect/manage-platform" />
+    <published>2026-12-10T20:58:01Z</published>
+    <updated>2026-12-10T20:58:01Z</updated>
+    <summary>Find Connect reports, support connected accounts, set application fees, and prepare US 1099 forms.</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:13607348375451835262</id>
+    <title>Accept payments with Connect - Stripe Documentation</title>
+    <link href="https://docs.stripe.com/connect/accept-payments" />
+    <published>2026-12-10T20:58:01Z</published>
+    <updated>2026-12-10T20:58:01Z</updated>
+    <summary>Compare Connect charge types, configure payment methods, and choose how to collect and manage payments.</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:4516674817438288094</id>
     <title>Use Stripe Tax with machine payments</title>
@@ -771,37 +803,5 @@
     <published>2026-11-10T10:44:33Z</published>
     <updated>2026-11-10T10:44:33Z</updated>
     <summary>Create a QueryRun with SQL against the analytical dataset, then retrieve a download URL or inline rows. Requires the Queries Read permission.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:17184795472988406221</id>
-    <title>Run a Sigma query programmatically - Stripe Documentation</title>
-    <link href="https://docs.stripe.com/reports/sigma-query-runs" />
-    <published>2026-11-10T10:44:33Z</published>
-    <updated>2026-11-10T10:44:33Z</updated>
-    <summary>You can programmatically execute SQL queries against your Stripe data using the QueryRun endpoints of the Reports API v2.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:12465156951724838520</id>
-    <title>Run a report from the Reports v1 API - Stripe Documentation</title>
-    <link href="https://docs.stripe.com/reports/v1-api" />
-    <published>2026-11-08T14:44:30Z</published>
-    <updated>2026-11-08T14:44:30Z</updated>
-    <summary>Check data availability, create report runs, and download CSV results with the Reports v1 API. Automate reporting with webhook notifications.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:18371695099439330972</id>
-    <title>Stripe API Reference</title>
-    <link href="https://docs.stripe.com/api?api-version=2026-10-28.preview" />
-    <published>2026-11-07T17:44:19Z</published>
-    <updated>2026-11-07T17:44:19Z</updated>
-    <summary>API Reference ... The Stripe API is organized around REST. Our API has predictable resource-oriented URLs, accepts form-encoded request bodies, returns ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:8186003233800073947</id>
-    <title>Approval Requests | Stripe API Reference</title>
-    <link href="https://docs.stripe.com/api/v2/core/approval-requests?api-version=2026-09-30.preview" />
-    <published>2026-11-05T20:45:00Z</published>
-    <updated>2026-11-05T20:45:00Z</updated>
-    <summary>An approval request represents a pending action that requires review before execution. Learn more about calling API v2 endpoints. Was this section ...</summary>
   </entry>
 </feed>
