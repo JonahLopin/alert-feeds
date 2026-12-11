@@ -2,8 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:adp-help</id>
   <title>ADP help (site:adp.com/about-adp/data-security/alerts/)</title>
-  <updated>2026-11-20T04:44:40Z</updated>
+  <updated>2026-12-11T10:49:52Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/adp-help.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:812720209906344980</id>
+    <title>NemesIIS vulnerability - ADP</title>
+    <link href="https://www.adp.com/about-adp/data-security/alerts/nemesiis-vulnerability" />
+    <published>2026-12-11T10:49:52Z</published>
+    <updated>2026-12-11T10:49:52Z</updated>
+    <summary>ADP is aware of recent reports regarding the NemesIIS vulnerability (CVE-2026-142748) affecting Microsoft Internet Information Services (IIS).</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:9010347098673763189</id>
     <title>Java4Shell vulnerability - ADP</title>

@@ -2,8 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:sovos-blog</id>
   <title>Sovos blog (site:sovos.com/blog/)</title>
-  <updated>2026-11-19T18:26:49Z</updated>
+  <updated>2026-12-11T10:49:52Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/sovos-blog.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:4040842298766197018</id>
+    <title>Scaling AI in Finance: From Pilots to Business Value - Sovos</title>
+    <link href="https://sovos.com/blog/vat/scaling-ai-in-finance-from-pilots-to-business-value/" />
+    <published>2026-12-11T10:49:52Z</published>
+    <updated>2026-12-11T10:49:52Z</updated>
+    <summary>Discover how Sovos' Chief AI Officer Yann Ravel-Sibillot helps finance leaders scale AI with trusted data, governance and accountability.</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:7637645649927520672</id>
     <title>FIRE System Closes: IRIS Takes Over Information Filing - Sovos</title>
