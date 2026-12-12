@@ -2,8 +2,128 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:stripe-help</id>
   <title>Stripe help (site:docs.stripe.com)</title>
-  <updated>2026-12-12T03:56:52Z</updated>
+  <updated>2026-12-12T19:21:41Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/stripe-help.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:9296542204122773418</id>
+    <title>stripe projects llm-context - Stripe CLI Reference</title>
+    <link href="https://docs.stripe.com/cli/projects/llm-context?__hsfp=3969827736&amp;__hssc=20629287.1.1573430400246&amp;__hstc=20629287.99a265337744294b740e0787aea508c4.1573430400243.1573430400244.1573430400245.1&amp;__previewId=&amp;__scoop_post=c4904d00-b41d-11e4-f4bb-90b11c3998fc&amp;__scoop_topic=4069647" />
+    <published>2026-12-12T19:21:41Z</published>
+    <updated>2026-12-12T19:21:41Z</updated>
+    <summary>List the LLM guidance URLs for your project's active providers, and sync each provider's guidance into a local agent skill file for AI coding ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:5448931871122493145</id>
+    <title>Confirm a Pix payment - Stripe JS Reference</title>
+    <link href="https://docs.stripe.com/js/payment_intents/confirm_pix_payment?client_id=1847728353.1786233602&amp;session_id=1786233602" />
+    <published>2026-12-12T19:21:41Z</published>
+    <updated>2026-12-12T19:21:41Z</updated>
+    <summary>When called, it will confirm the PaymentIntent with data you provide. Note that there are some additional requirements to this flow that are not ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:4367004672276768717</id>
+    <title>Getting started - Stripe CLI Reference</title>
+    <link href="https://docs.stripe.com/cli/get?__cf_chl_captcha_tk__=pmd_xWp7ZY2ij_8dkek_sxYFkalc5H8iDipDsrY0VXwc3TQ-1632481623-0-gqNtZGzNAxCjcnBszQ0l&amp;__s=1ngpkifa1w8cdaucpyke&amp;__wpdm_view_count=1052e89f97" />
+    <published>2026-12-12T19:21:41Z</published>
+    <updated>2026-12-12T19:21:41Z</updated>
+    <summary>You can pipe the output of this command to other tools. For example, you could use jq to extract information from JSON the API returns, and then use ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:3883250812497281708</id>
+    <title>Batch Jobs | Stripe API Reference</title>
+    <link href="https://docs.stripe.com/api/v2/core/batch-jobs?api-version=2026-11-18.preview" />
+    <published>2026-12-12T19:21:41Z</published>
+    <updated>2026-12-12T19:21:41Z</updated>
+    <summary>A batch job allows you to perform an API operation on a large set of records asynchronously. Learn more about calling API v2 endpoints. Was this ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:2717872539520234017</id>
+    <title>Person event types | Stripe API Reference</title>
+    <link href="https://docs.stripe.com/api/v2/core/persons/event-types?api-version=2026-11-18.preview" />
+    <published>2026-12-12T19:21:41Z</published>
+    <updated>2026-12-12T19:21:41Z</updated>
+    <summary>Fetched attributes · reason.requestnullable object. Information on the API request that instigated the event. Hide child attributes. reason.request.id ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:18093624307877832261</id>
+    <title>Invoice Line Items | Stripe API Reference</title>
+    <link href="https://docs.stripe.com/api/invoice-line-item?api-version=2026-11-18.preview" />
+    <published>2026-12-12T19:21:41Z</published>
+    <updated>2026-12-12T19:21:41Z</updated>
+    <summary>Invoice Line Items represent the individual lines within an invoice and only exist within the context of an invoice. Each line item is backed by ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:1624198966151149144</id>
+    <title>Payment Links | Stripe API Reference</title>
+    <link href="https://docs.stripe.com/api/payment-link?api-version=2026-11-18.preview" />
+    <published>2026-12-12T19:21:41Z</published>
+    <updated>2026-12-12T19:21:41Z</updated>
+    <summary>A payment link is a shareable URL that will take your customers to a hosted payment page. A payment link can be shared and used multiple times. When a ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:14787345481532741118</id>
+    <title>Common types of online fraud | Stripe Documentation</title>
+    <link href="https://docs.stripe.com/risk/fraud/fraud-types?locale=en-GB" />
+    <published>2026-12-12T19:21:41Z</published>
+    <updated>2026-12-12T19:21:41Z</updated>
+    <summary>Early fraud warnings. Another type of suspected fraud notification you might receive is an early fraud warning from the card issuer, which indicates ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:14422444000989729247</id>
+    <title>Payment Attempt Records | Stripe API Reference</title>
+    <link href="https://docs.stripe.com/api/payment-attempt-record?api-version=2026-11-18.preview" />
+    <published>2026-12-12T19:21:41Z</published>
+    <updated>2026-12-12T19:21:41Z</updated>
+    <summary>A Payment Attempt Record represents an individual attempt at making a payment, on or off Stripe. Each payment attempt tries to collect a fixed amount ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:13706685531888516843</id>
+    <title>The Onboarding Link object | Stripe API Reference</title>
+    <link href="https://docs.stripe.com/api/terminal/onboarding-link/object?api-version=2026-06-24.preview" />
+    <published>2026-12-12T19:21:41Z</published>
+    <updated>2026-12-12T19:21:41Z</updated>
+    <summary>link_options.apple_terms_and_conditionsnullable object. The options associated with the Apple Terms and Conditions link type. Hide child attributes ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:13030951573073827781</id>
+    <title>Approval Requests | Stripe API Reference</title>
+    <link href="https://docs.stripe.com/api/v2/core/approval-requests?api-version=2026-11-18.preview" />
+    <published>2026-12-12T19:21:41Z</published>
+    <updated>2026-12-12T19:21:41Z</updated>
+    <summary>An approval request represents a pending action that requires review before execution. Learn more about calling API v2 endpoints. Was this section ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:12948250393077294288</id>
+    <title>The Business Profile object | Stripe API Reference</title>
+    <link href="https://docs.stripe.com/api/v2/network/business-profiles/object?api-version=2026-11-18.preview" />
+    <published>2026-12-12T19:21:41Z</published>
+    <updated>2026-12-12T19:21:41Z</updated>
+    <summary>Attributes · idstring. The ID of the Stripe business profile; also known as the Network ID. · objectstring, value is "v2.network.business_profile".</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:12861562016748529512</id>
+    <title>Get the Payment Element - Stripe JS Reference</title>
+    <link href="https://docs.stripe.com/js/custom_checkout/get_payment_element?__from__=talkingdev&amp;__previewId=&amp;__s=gn54d6tbqzry8wswqpts" />
+    <published>2026-12-12T19:21:41Z</published>
+    <updated>2026-12-12T19:21:41Z</updated>
+    <summary>Setting up · The Elements object · The Element · Embedded Checkout · Checkout · React Stripe.js · Payment Intents · Setup Intents.</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:12041019158003542126</id>
+    <title>Stripe JS Reference</title>
+    <link href="https://docs.stripe.com/js?__readwiseLocation=&amp;__s=xxxxxxx" />
+    <published>2026-12-12T19:21:41Z</published>
+    <updated>2026-12-12T19:21:41Z</updated>
+    <summary>fonts array. An array of custom fonts, which elements created from the Elements object can use. · locale string · clientSecret Conditionally required ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:10207990550009433581</id>
+    <title>Outbound Transfers | Stripe API Reference</title>
+    <link href="https://docs.stripe.com/api/v2/money-management/outbound-transfers?api-version=2026-11-18.preview" />
+    <published>2026-12-12T19:21:41Z</published>
+    <updated>2026-12-12T19:21:41Z</updated>
+    <summary>Outbound Transfers v2 ... OutboundTransfer represents a single money movement from one FinancialAccount you own to a payout method you also own. ... Need ...</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:9901716449777367208</id>
     <title>Transaction Entries | Stripe API Reference</title>
@@ -683,125 +803,5 @@
     <published>2026-11-14T16:06:17Z</published>
     <updated>2026-11-14T16:06:17Z</updated>
     <summary>Connect an AI agent to Stripe MCP to provision services from the Stripe Projects catalog, deploy an app to Vercel, and attach a custom domain ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:2126024361365769354</id>
-    <title>Customize card brands | Stripe Documentation</title>
-    <link href="https://docs.stripe.com/payments/checkout/customization/card-brands?ui=elements" />
-    <published>2026-11-14T16:06:17Z</published>
-    <updated>2026-11-14T16:06:17Z</updated>
-    <summary>For Elements with Checkout Sessions, you can customize the card brands and funding types you want to restrict when you create a Checkout Session.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:17328251818832626122</id>
-    <title>Migrate to the Express Checkout Element with Checkout Sessions - Stripe Documentation</title>
-    <link href="https://docs.stripe.com/payments/checkout/express-checkout-element/migration" />
-    <published>2026-11-14T16:06:17Z</published>
-    <updated>2026-11-14T16:06:17Z</updated>
-    <summary>With the payment request button element, you create a paymentRequest object in your client-side code and provide the total, currency, and customer- ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:15907664093028520986</id>
-    <title>Accept a payment with the Express Checkout Element - Stripe Documentation</title>
-    <link href="https://docs.stripe.com/payments/checkout/express-checkout-element" />
-    <published>2026-11-14T16:06:17Z</published>
-    <updated>2026-11-14T16:06:17Z</updated>
-    <summary>Use the Express Checkout Element with the Checkout Sessions API to accept payments through one-click payment buttons.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:15501407454019075167</id>
-    <title>Collect tax in Africa - Stripe Documentation</title>
-    <link href="https://docs.stripe.com/tax/supported-countries/africa/collect-tax?tax-jurisdiction-africa=mauritius" />
-    <published>2026-11-14T16:06:17Z</published>
-    <updated>2026-11-14T16:06:17Z</updated>
-    <summary>You can see key properties and registration guidelines for each supported country, including: The thresholds that trigger registration obligations.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:15021397842860863317</id>
-    <title>Dynamically update line items | Stripe Documentation</title>
-    <link href="https://docs.stripe.com/payments/checkout/dynamically-update-line-items?ui=checkout-form" />
-    <published>2026-11-14T16:06:17Z</published>
-    <updated>2026-11-14T16:06:17Z</updated>
-    <summary>This guide demonstrates how to update line items to upsell a subscription, but you can also: Check inventory: Run inventory checks and holds when ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:14853643204165586495</id>
-    <title>Account farming prevention | Stripe Documentation</title>
-    <link href="https://docs.stripe.com/radar/account-farming" />
-    <published>2026-11-14T16:06:17Z</published>
-    <updated>2026-11-14T16:06:17Z</updated>
-    <summary>Use Stripe Radar's account farming signals to identify coordinated account abuse and write rules to block associated card payments.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:14384147587860008124</id>
-    <title>Add custom payment methods with Elements - Stripe Documentation</title>
-    <link href="https://docs.stripe.com/payments/checkout/custom-payment-methods" />
-    <published>2026-11-14T16:06:17Z</published>
-    <updated>2026-11-14T16:06:17Z</updated>
-    <summary>Learn how to add custom payment methods to Elements with the Checkout Sessions API.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:14241624212914863860</id>
-    <title>Collect tax IDs with the Tax ID Element - Stripe Documentation</title>
-    <link href="https://docs.stripe.com/payments/checkout/tax-id-element" />
-    <published>2026-11-14T16:06:17Z</published>
-    <updated>2026-11-14T16:06:17Z</updated>
-    <summary>Use the Tax ID Element in your Elements integration with the Checkout Sessions API to collect your customer's business tax ID.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:13499143453814559793</id>
-    <title>Save and retrieve customer payment methods | Stripe Documentation</title>
-    <link href="https://docs.stripe.com/payments/checkout/save-customer-payment-methods" />
-    <published>2026-11-14T16:06:17Z</published>
-    <updated>2026-11-14T16:06:17Z</updated>
-    <summary>Learn about saved payment methods in the Payment Element with the Checkout Sessions API.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:12667060304223673388</id>
-    <title>Returns - Stripe JS Reference</title>
-    <link href="https://docs.stripe.com/js/custom_checkout/get_contact_details_element?__=&amp;__hsfp=1811981423&amp;__hssc=45788219.1.1688417328121&amp;__hstc=45788219.0b30c006033f700583a64b312f758497.1688417328121.1688417328121.1688417328121.1&amp;__previewId=&amp;__s=pipu7t2sfttzvnmqsxqp" />
-    <published>2026-11-14T16:06:17Z</published>
-    <updated>2026-11-14T16:06:17Z</updated>
-    <summary>Setting up · The Elements object · The Element · Embedded Checkout · Checkout · React Stripe.js · Payment Intents · Setup Intents.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:10645526226300559061</id>
-    <title>Dynamically update payment amounts with Elements | Stripe Documentation</title>
-    <link href="https://docs.stripe.com/payments/checkout/dynamically-update-amounts" />
-    <published>2026-11-14T16:06:17Z</published>
-    <updated>2026-11-14T16:06:17Z</updated>
-    <summary>Update Checkout Session amounts in your Elements integration when customers change quantities, shipping, or discounts.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:10240469843606056627</id>
-    <title>Update a trial offer | Stripe API Reference</title>
-    <link href="https://docs.stripe.com/api/product-catalog/trial-offer/update" />
-    <published>2026-11-14T16:06:17Z</published>
-    <updated>2026-11-14T16:06:17Z</updated>
-    <summary>Updates the specified trial offer by setting the values of the parameters passed. Any parameters not provided are left unchanged. Parameters ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:17806366736642007197</id>
-    <title>Supported metrics | Stripe Documentation</title>
-    <link href="https://docs.stripe.com/data/metrics/supported-metrics" />
-    <published>2026-11-13T20:06:38Z</published>
-    <updated>2026-11-13T20:06:38Z</updated>
-    <summary>Without product or price grouping or filtering, the counts are unique-session-grain. Grouping or filtering by product_id or price_id instead computes ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:13433495769161560067</id>
-    <title>Dynamically customize shipping options - Stripe Documentation</title>
-    <link href="https://docs.stripe.com/payments/checkout/custom-shipping-options?ui=elements" />
-    <published>2026-11-13T20:06:38Z</published>
-    <updated>2026-11-13T20:06:38Z</updated>
-    <summary>Customize shipping options. Server-side · Retrieve the Checkout Session using the checkoutSessionId from the request body. · Validate the customer's ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:10004146594614017937</id>
-    <title>Collect surcharges | Stripe Documentation</title>
-    <link href="https://docs.stripe.com/payments/checkout/surcharge/automatic-surcharge?ui=elements" />
-    <published>2026-11-13T20:06:38Z</published>
-    <updated>2026-11-13T20:06:38Z</updated>
-    <summary>Configure your Checkout Session to collect surcharge · Set automatic_surcharge[enabled] to true , along with an automatic_surcharge[calculation_basis] ...</summary>
   </entry>
 </feed>
