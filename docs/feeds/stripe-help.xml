@@ -2,8 +2,168 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:stripe-help</id>
   <title>Stripe help (site:docs.stripe.com)</title>
-  <updated>2026-12-10T20:58:01Z</updated>
+  <updated>2026-12-12T03:56:52Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/stripe-help.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:9901716449777367208</id>
+    <title>Transaction Entries | Stripe API Reference</title>
+    <link href="https://docs.stripe.com/api/v2/money-management/transaction-entries?api-version=2026-10-28.preview" />
+    <published>2026-12-12T03:56:52Z</published>
+    <updated>2026-12-12T03:56:52Z</updated>
+    <summary>TransactionEntries model funds moving between availability states for a given Transaction. Learn more about calling API v2 endpoints. Was this section ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:8332072452104378880</id>
+    <title>Account Signals | Stripe API Reference</title>
+    <link href="https://docs.stripe.com/api/v2/signals/account-signals?api-version=2026-11-18.preview" />
+    <published>2026-12-12T03:56:52Z</published>
+    <updated>2026-12-12T03:56:52Z</updated>
+    <summary>An automatically evaluated signal on an account. Each Account Signal object corresponds to exactly one signal type, indicated by type. Only the type- ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:8126778490095740317</id>
+    <title>External Account Cards | Stripe API Reference</title>
+    <link href="https://docs.stripe.com/api/external_account_cards?api-version=2026-11-18.preview" />
+    <published>2026-12-12T03:56:52Z</published>
+    <updated>2026-12-12T03:56:52Z</updated>
+    <summary>External Account Cards v1 ... External account cards are debit cards associated with a Stripe platform's connected accounts for the purpose of ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:8041256345223138541</id>
+    <title>How tax amounts work - Stripe Documentation</title>
+    <link href="https://docs.stripe.com/tax/reports/tax-amounts" />
+    <published>2026-12-12T03:56:52Z</published>
+    <updated>2026-12-12T03:56:52Z</updated>
+    <summary>Learn how Stripe Tax defines and calculates collected tax, uncollected tax, unconfirmed tax, tax liability, estimated tax due, and remitted tax.</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:7374537368344346389</id>
+    <title>Version your custom objects | Stripe Documentation</title>
+    <link href="https://docs.stripe.com/custom-objects/versioning" />
+    <published>2026-12-12T03:56:52Z</published>
+    <updated>2026-12-12T03:56:52Z</updated>
+    <summary>Publish new versions of your custom object definitions while existing integrations continue to read and write records through the schema version ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:6018727969374024381</id>
+    <title>Adjustments v2 - Stripe API Reference</title>
+    <link href="https://docs.stripe.com/api/v2/money-management/adjustments?api-version=2026-11-18.preview" />
+    <published>2026-12-12T03:56:52Z</published>
+    <updated>2026-12-12T03:56:52Z</updated>
+    <summary>Adjustments v2 ... An Adjustment records a credit or debit that Stripe makes to your Financial Account balance, for example to correct technical or ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:5637940834941122279</id>
+    <title>Stripe API Reference</title>
+    <link href="https://docs.stripe.com/api?api-version=2026-11-18.preview" />
+    <published>2026-12-12T03:56:52Z</published>
+    <updated>2026-12-12T03:56:52Z</updated>
+    <summary>API Reference ... The Stripe API is organized around REST. Our API has predictable resource-oriented URLs, accepts form-encoded request bodies, returns ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:4331355620457682748</id>
+    <title>Send money to other financial accounts - Stripe Documentation</title>
+    <link href="https://docs.stripe.com/treasury/send/instant-transfers?locale=en-GB" />
+    <published>2026-12-12T03:56:52Z</published>
+    <updated>2026-12-12T03:56:52Z</updated>
+    <summary>Send an instant transfer · On the Treasury page, click Send. · Enter the profile, or click Add recipient and enter the business's email and country.</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:3347973859128790005</id>
+    <title>Available payment methods change event - Stripe JS Reference</title>
+    <link href="https://docs.stripe.com/js/custom_checkout/element_events/on_availablepaymentmethodschange" />
+    <published>2026-12-12T03:56:52Z</published>
+    <updated>2026-12-12T03:56:52Z</updated>
+    <summary>The type of element the event is fired from. paymentMethods object | undefined. Describes which payment methods are available in the ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:3339841806398899786</id>
+    <title>Terminal SDK V5 migration guide - Stripe Documentation</title>
+    <link href="https://docs.stripe.com/terminal/references/sdk-v5-migration-guide" />
+    <published>2026-12-12T03:56:52Z</published>
+    <updated>2026-12-12T03:56:52Z</updated>
+    <summary>The Stripe Terminal iOS and Android SDKs have been updated with a number of breaking changes in APIs and behavior, some of which require you to update ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:329530485895032962</id>
+    <title>Use custom objects with Stripe Apps and Workflows</title>
+    <link href="https://docs.stripe.com/custom-objects/apps-and-workflows" />
+    <published>2026-12-12T03:56:52Z</published>
+    <updated>2026-12-12T03:56:52Z</updated>
+    <summary>A Stripe app UI extension is a React component that Stripe renders in the Dashboard. Your app's UI can read and write your records, so your team can ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:18313474980038720340</id>
+    <title>Confirm a setup - Stripe JS Reference</title>
+    <link href="https://docs.stripe.com/js/setup_intents/confirm_setup?client_id=1937835283.1772150402&amp;session_id=1772150402" />
+    <published>2026-12-12T03:56:52Z</published>
+    <updated>2026-12-12T03:56:52Z</updated>
+    <summary>Use stripe.confirmSetup to confirm a SetupIntent using data collected by the Payment Element, or with manually provided data via confirmParams .</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:15683067650904004162</id>
+    <title>Customize appearance | Stripe Documentation</title>
+    <link href="https://docs.stripe.com/payments/checkout/customization/appearance?ui=elements" />
+    <published>2026-12-12T03:56:52Z</published>
+    <updated>2026-12-12T03:56:52Z</updated>
+    <summary>You can visually customize Elements to match the design of your site with the appearance option. The layout of each Element stays consistent, ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:14743708047464678765</id>
+    <title>Account Links | Stripe API Reference</title>
+    <link href="https://docs.stripe.com/api/v2/core/account-links?api-version=2026-11-18.preview" />
+    <published>2026-12-12T03:56:52Z</published>
+    <updated>2026-12-12T03:56:52Z</updated>
+    <summary>Account Links v2 ... Account Links let a platform create a temporary, single-use URL that an account can use to access a Stripe-hosted flow for ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:14560968623878626272</id>
+    <title>Manage custom objects in the Dashboard - Stripe Documentation</title>
+    <link href="https://docs.stripe.com/custom-objects/dashboard" />
+    <published>2026-12-12T03:56:52Z</published>
+    <updated>2026-12-12T03:56:52Z</updated>
+    <summary>View custom object definitions and records in the Dashboard, where you can search, filter, sort, customize columns, save views, ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:14321417403311983336</id>
+    <title>Elements - Stripe JS Reference</title>
+    <link href="https://docs.stripe.com/js/react_stripe_js/elements/elements_provider?__hsfp=358879226&amp;__hssc=235270366.1.1647907200035&amp;__previewId=&amp;__s=gn54d6tbqzry8wswqpts" />
+    <published>2026-12-12T03:56:52Z</published>
+    <updated>2026-12-12T03:56:52Z</updated>
+    <summary>Elements mounts the Stripe Elements context for @stripe/react-stripe-js . Wrap the portion of your React tree that renders individual Element ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:12193415539161469489</id>
+    <title>Issuing Elements - Stripe JS Reference</title>
+    <link href="https://docs.stripe.com/js/element/issuing?client_id=1937835283.1772150402&amp;session_id=1772150402" />
+    <published>2026-12-12T03:56:52Z</published>
+    <updated>2026-12-12T03:56:52Z</updated>
+    <summary>This method creates an instance of an individual Issuing Element. It takes the type of Element to create as well as an options object. Method ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:11298768232370227740</id>
+    <title>Card verification checks - Stripe Documentation</title>
+    <link href="https://docs.stripe.com/risk/fraud/verification?locale=en-GB" />
+    <published>2026-12-12T03:56:52Z</published>
+    <updated>2026-12-12T03:56:52Z</updated>
+    <summary>Learn how to make use of card verification checks to protect against disputes and fraud. ... When a card payment is submitted to a card network for ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:10816218005803177685</id>
+    <title>Test card numbers - Stripe Documentation</title>
+    <link href="https://docs.stripe.com/testing?payment-method=bacs-direct-debit" />
+    <published>2026-12-12T03:56:52Z</published>
+    <updated>2026-12-12T03:56:52Z</updated>
+    <summary>You can access your sandboxes using the account picker in the Dashboard. Test cards act as “fake” credit cards, and allow you to simulate the ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:106777920782783075</id>
+    <title>Meter Event Adjustments | Stripe API Reference</title>
+    <link href="https://docs.stripe.com/api/v2/billing/meter-event-adjustments?api-version=2026-10-28.preview" />
+    <published>2026-12-12T03:56:52Z</published>
+    <updated>2026-12-12T03:56:52Z</updated>
+    <summary>A billing meter event adjustment is a resource that allows you to cancel a meter event. For example, you might create a billing meter event adjustment ...</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:17569514546234401513</id>
     <title>Configure account Dashboards - Stripe Documentation</title>
@@ -643,165 +803,5 @@
     <published>2026-11-13T20:06:38Z</published>
     <updated>2026-11-13T20:06:38Z</updated>
     <summary>Configure your Checkout Session to collect surcharge · Set automatic_surcharge[enabled] to true , along with an automatic_surcharge[calculation_basis] ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:16827804621733525377</id>
-    <title>Issuing regulated customer notices | Stripe Documentation</title>
-    <link href="https://docs.stripe.com/issuing/commercial-compliance/issuing-regulated-customer-notices?issuing-notices-sender=platform" />
-    <published>2026-11-12T23:45:17Z</published>
-    <updated>2026-11-12T23:45:17Z</updated>
-    <summary>Stripe offers a no-code solution to send regulated emails on your behalf. We recommend this option because it helps you stay compliant automatically.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:9047186606943768044</id>
-    <title>Rate Card Custom Unit Overage Rates | Stripe API Reference</title>
-    <link href="https://docs.stripe.com/api/v2/billing/rate-card-custom-unit-overage-rates" />
-    <published>2026-11-12T09:07:53Z</published>
-    <updated>2026-11-12T09:07:53Z</updated>
-    <summary>A rate card custom unit overage rate defines the conversion rate from a custom pricing unit to fiat currency when credits are exhausted. This enables ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:7214175324765221050</id>
-    <title>Inbound Transfer Mandates | Stripe API Reference</title>
-    <link href="https://docs.stripe.com/api/v2/money-management/inbound-transfer-mandates" />
-    <published>2026-11-12T09:07:53Z</published>
-    <updated>2026-11-12T09:07:53Z</updated>
-    <summary>An InboundTransferMandate represents Stripe's authorization to debit a merchant's external bank account (v2 credential) on their behalf. ... Need help?</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:694856652413688570</id>
-    <title>Spending Mandates | Stripe API Reference</title>
-    <link href="https://docs.stripe.com/api/v2/money-management/spending-mandates" />
-    <published>2026-11-12T09:07:53Z</published>
-    <updated>2026-11-12T09:07:53Z</updated>
-    <summary>A SpendingMandate authorizes a counterparty to pull money from a Financial Account. Learn more about calling API v2 endpoints. Was this section ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:6443898604433181806</id>
-    <title>Earned Credits v2 - Stripe API Reference</title>
-    <link href="https://docs.stripe.com/api/v2/money-management/earned-credits" />
-    <published>2026-11-12T09:07:53Z</published>
-    <updated>2026-11-12T09:07:53Z</updated>
-    <summary>Need help? Contact Support. Chat with Stripe developers on Discord. Check out our changelog.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:61087197590445606</id>
-    <title>Contracts | Stripe API Reference</title>
-    <link href="https://docs.stripe.com/api/v2/billing-contracts" />
-    <published>2026-11-12T09:07:53Z</published>
-    <updated>2026-11-12T09:07:53Z</updated>
-    <summary>A contract is an agreement between a customer and a merchant that specifies the products and services being purchased, their pricing, usage terms, and ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:3309265839870597283</id>
-    <title>Resource Copy Records | Stripe API Reference</title>
-    <link href="https://docs.stripe.com/api/v2/core/resource-copy-records" />
-    <published>2026-11-12T09:07:53Z</published>
-    <updated>2026-11-12T09:07:53Z</updated>
-    <summary>A resource copy record tracks the relationship between an object in a source account and its copied counterpart in a destination account. ... Need help?</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:1999520579149050143</id>
-    <title>Inbound Fundings v2 - Stripe API Reference</title>
-    <link href="https://docs.stripe.com/api/v2/money-management/inbound-fundings" />
-    <published>2026-11-12T09:07:53Z</published>
-    <updated>2026-11-12T09:07:53Z</updated>
-    <summary>An InboundFunding represents an other-to-me pull movement into a FinancialAccount. Learn more about calling API v2 endpoints. Was this section helpful ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:18107073308317126131</id>
-    <title>Network Tokens v2 - Stripe API Reference</title>
-    <link href="https://docs.stripe.com/api/v2/core/vault/network-tokens" />
-    <published>2026-11-12T09:07:53Z</published>
-    <updated>2026-11-12T09:07:53Z</updated>
-    <summary>A NetworkToken object represents a network token provisioned for a card. Learn more about calling API v2 endpoints. Was this section helpful?YesNo.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:15131999441799509829</id>
-    <title>Custom Pricing Units | Stripe API Reference</title>
-    <link href="https://docs.stripe.com/api/v2/billing/custom-pricing-units" />
-    <published>2026-11-12T09:07:53Z</published>
-    <updated>2026-11-12T09:07:53Z</updated>
-    <summary>The Custom Pricing Unit object. Learn more about calling API v2 endpoints. Was this section helpful?YesNo.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:11540242838516143044</id>
-    <title>Fee Batches | Stripe API Reference</title>
-    <link href="https://docs.stripe.com/api/v2/core/fee-batches" />
-    <published>2026-11-12T09:07:53Z</published>
-    <updated>2026-11-12T09:07:53Z</updated>
-    <summary>A FeeBatch represents a settlement grouping of fees. It bridges the fee domain with actual money movement, tracking what was settled and how. Learn ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:11501438840455152343</id>
-    <title>Received Debit Mandates | Stripe API Reference</title>
-    <link href="https://docs.stripe.com/api/v2/money-management/received-debit-mandates" />
-    <published>2026-11-12T09:07:53Z</published>
-    <updated>2026-11-12T09:07:53Z</updated>
-    <summary>A ReceivedDebitMandate represents an authorization from a third party to debit a financial account on a recurring basis. Learn more about calling API ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:10157764222728523968</id>
-    <title>Funding Intents | Stripe API Reference</title>
-    <link href="https://docs.stripe.com/api/v2/money-management/funding-intents" />
-    <published>2026-11-12T09:07:53Z</published>
-    <updated>2026-11-12T09:07:53Z</updated>
-    <summary>A FundingIntent represents the lifecycle of adding funds to a FinancialAccount. Learn more about calling API v2 endpoints. Was this section helpful?</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:7299100348183929988</id>
-    <title>The Customer portal configuration object | Stripe API Reference</title>
-    <link href="https://docs.stripe.com/api/customer_portal/configurations/object?api-version=2026-10-28.preview" />
-    <published>2026-11-11T17:44:53Z</published>
-    <updated>2026-11-11T17:44:53Z</updated>
-    <summary>Attributes · idstring. Unique identifier for the object. · objectstring, value is "billing_portal.configuration" · activeboolean · applicationnullable ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:499688698766006807</id>
-    <title>Inbound Transfers v2 - Stripe API Reference</title>
-    <link href="https://docs.stripe.com/api/v2/money-management/inbound-transfers?api-version=2026-10-28.preview" />
-    <published>2026-11-11T17:44:53Z</published>
-    <updated>2026-11-11T17:44:53Z</updated>
-    <summary>An InboundTransfer object, representing a money movement from a user owned PaymentMethod to a FinancialAccount belonging to the same user. Learn more ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:4009932443448941189</id>
-    <title>Outbound Transfers | Stripe API Reference</title>
-    <link href="https://docs.stripe.com/api/v2/money-management/outbound-transfers?api-version=2026-10-28.preview" />
-    <published>2026-11-11T17:44:53Z</published>
-    <updated>2026-11-11T17:44:53Z</updated>
-    <summary>Outbound Transfers v2 ... OutboundTransfer represents a single money movement from one FinancialAccount you own to a payout method you also own. ... Need ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:364013935007585276</id>
-    <title>Business Profiles | Stripe API Reference</title>
-    <link href="https://docs.stripe.com/api/v2/network/business-profiles?api-version=2026-10-28.preview" />
-    <published>2026-11-11T17:44:53Z</published>
-    <updated>2026-11-11T17:44:53Z</updated>
-    <summary>The Stripe business profile represents a business' public identity on the Stripe network. Learn more about calling API v2 endpoints. Was this section ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:5498119005365095702</id>
-    <title>Monitor and debug scripts - Stripe Documentation</title>
-    <link href="https://docs.stripe.com/extensions/scripts/monitor-and-debug" />
-    <published>2026-11-11T02:24:07Z</published>
-    <updated>2026-11-11T02:24:07Z</updated>
-    <summary>You can use Workbench to inspect extension runs and troubleshoot failures. For Billing extensions, you can also receive email or event ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:3086239793551697411</id>
-    <title>Enums | Stripe API Reference</title>
-    <link href="https://docs.stripe.com/api/enums?api-version=2026-10-28.preview" />
-    <published>2026-11-10T20:44:27Z</published>
-    <updated>2026-11-10T20:44:27Z</updated>
-    <summary>Some properties on API resources use a fixed set of possible string values, which are known as enums. Enums can be closed or open: Closed: The set of ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:471714446565255243</id>
-    <title>Run a SQL query - Stripe Documentation</title>
-    <link href="https://docs.stripe.com/data/api/queries" />
-    <published>2026-11-10T10:44:33Z</published>
-    <updated>2026-11-10T10:44:33Z</updated>
-    <summary>Create a QueryRun with SQL against the analytical dataset, then retrieve a download URL or inline rows. Requires the Queries Read permission.</summary>
   </entry>
 </feed>
