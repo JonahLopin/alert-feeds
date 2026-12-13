@@ -2,8 +2,24 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:stripe-help</id>
   <title>Stripe help (site:docs.stripe.com)</title>
-  <updated>2026-12-12T19:21:41Z</updated>
+  <updated>2026-12-13T08:10:04Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/stripe-help.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:3640987412422159495</id>
+    <title>Cancel an Outbound Transfer | Stripe API Reference</title>
+    <link href="https://docs.stripe.com/api/v2/money-management/outbound-transfers/cancel?api-version=2026-11-18.preview" />
+    <published>2026-12-13T08:10:04Z</published>
+    <updated>2026-12-13T08:10:04Z</updated>
+    <summary>Cancel an Outbound Transfer v2 ... Cancels an OutboundTransfer. Only processing OutboundTransfers can be canceled. Learn more about calling API v2 ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:15476308903530958649</id>
+    <title>The Billing Meter Event Summary object | Stripe API Reference</title>
+    <link href="https://docs.stripe.com/api/billing/meter-event-summary/object?api-version=2026-11-18.preview" />
+    <published>2026-12-13T08:10:04Z</published>
+    <updated>2026-12-13T08:10:04Z</updated>
+    <summary>Attributes · idstring. Unique identifier for the object. · objectstring, value is "billing.meter_event_summary" · aggregated_valuenumber. Aggregated ...</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:9296542204122773418</id>
     <title>stripe projects llm-context - Stripe CLI Reference</title>
@@ -787,21 +803,5 @@
     <published>2026-11-14T16:06:17Z</published>
     <updated>2026-11-14T16:06:17Z</updated>
     <summary>You can allow your eligible connected accounts to earn interest in a savings financial account. Request access. Having Treasury for platforms enabled ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:7782481668965790516</id>
-    <title>Build a subscriptions integration - Stripe Documentation</title>
-    <link href="https://docs.stripe.com/billing/subscriptions/build-subscriptions?payment-ui=checkout&amp;ui=embedded-page&amp;platform=web" />
-    <published>2026-11-14T16:06:17Z</published>
-    <updated>2026-11-14T16:06:17Z</updated>
-    <summary>Build subscriptions integrations using Checkout or custom payment flows with Elements for fixed-price, per-seat, and usage-based billing models.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:7474262212824202004</id>
-    <title>Provision and deploy apps with AI agents - Stripe Documentation</title>
-    <link href="https://docs.stripe.com/projects/mcp" />
-    <published>2026-11-14T16:06:17Z</published>
-    <updated>2026-11-14T16:06:17Z</updated>
-    <summary>Connect an AI agent to Stripe MCP to provision services from the Stripe Projects catalog, deploy an app to Vercel, and attach a custom domain ...</summary>
   </entry>
 </feed>
