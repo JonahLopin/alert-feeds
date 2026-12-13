@@ -2,8 +2,24 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:stripe-help</id>
   <title>Stripe help (site:docs.stripe.com)</title>
-  <updated>2026-12-13T08:10:04Z</updated>
+  <updated>2026-12-13T23:53:15Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/stripe-help.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:16517663803752450518</id>
+    <title>The Financial Account object | Stripe API Reference</title>
+    <link href="https://docs.stripe.com/api/v2/money-management/financial-accounts/object?api-version=2026-11-18.preview" />
+    <published>2026-12-13T23:53:15Z</published>
+    <updated>2026-12-13T23:53:15Z</updated>
+    <summary>The FinancialAccount's balance, split into available , inbound_pending , and outbound_pending balances. Each balance is a hash keyed by lowercase ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:13917331755726808882</id>
+    <title>Received Debit event types | Stripe API Reference</title>
+    <link href="https://docs.stripe.com/api/v2/money-management/received-debits/event-types?api-version=2026-11-18.preview" />
+    <published>2026-12-13T23:53:15Z</published>
+    <updated>2026-12-13T23:53:15Z</updated>
+    <summary>Attributes · idstring · objectstring, value is "v2.core.event" · contextnullable string · createdtimestamp · livemodeboolean · related_objectobject.</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:3640987412422159495</id>
     <title>Cancel an Outbound Transfer | Stripe API Reference</title>
@@ -787,21 +803,5 @@
     <published>2026-11-15T08:08:19Z</published>
     <updated>2026-11-15T08:08:19Z</updated>
     <summary>Configure your Checkout Session to collect tax ... To start collecting tax: ... This code enables automatic tax calculation using Stripe Tax, a tax code, ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:18370535762810399770</id>
-    <title>Notifications réglementées Issuing destinées aux clients | Documentation Stripe</title>
-    <link href="https://docs.stripe.com/issuing/commercial-compliance/issuing-regulated-customer-notices?issuing-notices-sender=platform&amp;locale=fr-FR" />
-    <published>2026-11-14T21:05:40Z</published>
-    <updated>2026-11-14T21:05:40Z</updated>
-    <summary>Envoyez vos modèles d'e-mails · Effectuer l'intégration avec l'API Notice Reporting de Stripe · Notifications facultatives · Informer Stripe lorsque vous ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:8357886982859832540</id>
-    <title>Savings financial accounts | Stripe Documentation</title>
-    <link href="https://docs.stripe.com/treasury/connect/savings-financial-accounts" />
-    <published>2026-11-14T16:06:17Z</published>
-    <updated>2026-11-14T16:06:17Z</updated>
-    <summary>You can allow your eligible connected accounts to earn interest in a savings financial account. Request access. Having Treasury for platforms enabled ...</summary>
   </entry>
 </feed>
