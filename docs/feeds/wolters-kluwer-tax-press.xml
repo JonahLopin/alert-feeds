@@ -2,8 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:wolters-kluwer-tax-press</id>
   <title>Wolters Kluwer Tax press (site:wolterskluwer.com/en/news/)</title>
-  <updated>2026-12-10T05:04:42Z</updated>
+  <updated>2026-12-15T10:17:58Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/wolters-kluwer-tax-press.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:4825877401820568937</id>
+    <title>Japan's finance leaders are ready to put AI to work, and say it starts with trusted data</title>
+    <link href="https://www.wolterskluwer.com/en/news/japan-finance-leaders-ready-for-ai-intouch-polls" />
+    <published>2026-12-15T10:17:58Z</published>
+    <updated>2026-12-15T10:17:58Z</updated>
+    <summary>Faster decisions and greater productivity top the list of expected AI payoffs, and nearly half expect AI agents to support decisions with ...</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:15172920862081564162</id>
     <title>Healthcare AI faces its reality check in 2027, Wolters Kluwer experts predict</title>
@@ -251,21 +259,5 @@
     <published>2026-10-20T17:12:03Z</published>
     <updated>2026-10-20T17:12:03Z</updated>
     <summary>Physicians can see Doximity Ask's AI-generated answer in addition to expert-written content from UpToDate.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:1914713487168910469</id>
-    <title>What does it take to put AI to work in finance? - Wolters Kluwer</title>
-    <link href="https://www.wolterskluwer.com/en/news/cch-tagetik-na-intouch-2026" />
-    <published>2026-10-16T00:25:53Z</published>
-    <updated>2026-10-16T00:25:53Z</updated>
-    <summary>CCH Tagetik North America inTouch 2026, held in Atlanta on September 23 and 24 2026, brought customers, prospects, partners and other finance ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:14909762212827147019</id>
-    <title>Internal audit eyes broader AI use as governance and skills become priorities</title>
-    <link href="https://www.wolterskluwer.com/en/news/internal-audit-ai-use-governance-skills-become-priorities" />
-    <published>2026-10-16T00:25:53Z</published>
-    <updated>2026-10-16T00:25:53Z</updated>
-    <summary>Wolters Kluwer TeamMate webinar polling shows how internal audit teams are using AI, where they expect the greatest value, and why governance and ...</summary>
   </entry>
 </feed>
