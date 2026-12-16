@@ -2,8 +2,40 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:stripe-help</id>
   <title>Stripe help (site:docs.stripe.com)</title>
-  <updated>2026-12-15T10:17:58Z</updated>
+  <updated>2026-12-16T04:47:06Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/stripe-help.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:6823175395226487261</id>
+    <title>Accept a payment with GCash - Stripe Documentation</title>
+    <link href="https://docs.stripe.com/payments/gcash/accept-a-payment" />
+    <published>2026-12-16T04:47:06Z</published>
+    <updated>2026-12-16T04:47:06Z</updated>
+    <summary>You need preview access to accept GCash payments. Join the preview waitlist if your account doesn't have access. For a one-time payment, ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:16626538107998866879</id>
+    <title>Build a list page | Stripe Documentation</title>
+    <link href="https://docs.stripe.com/stripe-apps/patterns/listpage" />
+    <published>2026-12-16T04:47:06Z</published>
+    <updated>2026-12-16T04:47:06Z</updated>
+    <summary>Let users search, filter, sort, and browse records with ListPage in a full-page Stripe app.</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:11619385754722461349</id>
+    <title>ListPage component for Stripe Apps</title>
+    <link href="https://docs.stripe.com/stripe-apps/components/listpage" />
+    <published>2026-12-16T04:47:06Z</published>
+    <updated>2026-12-16T04:47:06Z</updated>
+    <summary>Use ListPage to display a searchable, sortable list of objects in your Stripe app.</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:10379204745518154436</id>
+    <title>GCash payments | Stripe Documentation</title>
+    <link href="https://docs.stripe.com/payments/gcash" />
+    <published>2026-12-16T04:47:06Z</published>
+    <updated>2026-12-16T04:47:06Z</updated>
+    <summary>GCash is a popular mobile wallet in the Philippines. Customers maintain a balance in their GCash wallet and can use it to pay for online purchases ...</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:2618185226927671853</id>
     <title>Dispute reason code categories | Stripe Documentation</title>
@@ -771,37 +803,5 @@
     <published>2026-11-20T11:06:32Z</published>
     <updated>2026-11-20T11:06:32Z</updated>
     <summary>A claimable sandbox is a Stripe sandbox that a user can claim into a new or existing Stripe account through an onboarding link. You can prefill it ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:1146964016917686488</id>
-    <title>Tax Form Corrections | Stripe API Reference</title>
-    <link href="https://docs.stripe.com/api/tax/form-corrections" />
-    <published>2026-11-20T11:06:32Z</published>
-    <updated>2026-11-20T11:06:32Z</updated>
-    <summary>Corrections to filed tax forms. Was this section helpful?YesNo. Need ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:13567293934307759911</id>
-    <title>Download financial account statements - Stripe Documentation</title>
-    <link href="https://docs.stripe.com/treasury/statements" />
-    <published>2026-11-19T21:06:00Z</published>
-    <updated>2026-11-19T21:06:00Z</updated>
-    <summary>Learn how to download monthly PDF statements for your financial accounts in the Stripe Dashboard, what each statement includes, and how corrected ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:1166781619552248045</id>
-    <title>Metronome invoice and payment reference - Stripe Documentation</title>
-    <link href="https://docs.stripe.com/billing/metronome-invoice-payment-reference" />
-    <published>2026-11-19T17:06:05Z</published>
-    <updated>2026-11-19T17:06:05Z</updated>
-    <summary>Review the invoice lifecycle, invoice attributes, payment collection, and post-invoice operations for Metronome invoices in Stripe.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:6607998940637392025</id>
-    <title>Crypto Onramp Transaction Limits | Stripe API Reference</title>
-    <link href="https://docs.stripe.com/api/crypto/onramp_transaction_limits?api-version=2026-08-26.preview" />
-    <published>2026-11-17T15:07:11Z</published>
-    <updated>2026-11-17T15:07:11Z</updated>
-    <summary>This object represents the limit for the remaining amount that the crypto customer can onramp. Was this section helpful?YesNo. Retrieve Onramp ...</summary>
   </entry>
 </feed>
