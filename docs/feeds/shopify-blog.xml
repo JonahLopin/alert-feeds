@@ -2,8 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:shopify-blog</id>
   <title>Shopify blog (site:shopify.com/blog/)</title>
-  <updated>2026-12-17T02:59:41Z</updated>
+  <updated>2026-12-17T09:35:39Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/shopify-blog.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:16661382522978930396</id>
+    <title>https://www.shopify.com/blog/switching-costs?country=us&amp;lang=en</title>
+    <link href="https://www.shopify.com/blog/switching-costs?country=us&amp;lang=en" />
+    <published>2026-12-17T09:35:39Z</published>
+    <updated>2026-12-17T09:35:39Z</updated>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:3376031507649057568</id>
     <title>How KM Tools Turns Customer Frustration Into a $10 Million Business (2026) - Shopify</title>
@@ -774,13 +781,5 @@
     <published>2026-10-29T12:33:34Z</published>
     <updated>2026-10-29T12:33:34Z</updated>
     <summary>Fraud prevention and dispute management, built into Shopify—and much of it is already working on your store.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:10656123782082739365</id>
-    <title>How to Start and Run a Shopify Store with AI Agents (2026)</title>
-    <link href="https://www.shopify.com/blog/how-to-start-and-run-a-shopify-store-with-ai-agents" />
-    <published>2026-10-29T12:33:34Z</published>
-    <updated>2026-10-29T12:33:34Z</updated>
-    <summary>The distance between having an idea and launching a business is shrinking. Your first step can be as simple as a conversation with an AI agent.</summary>
   </entry>
 </feed>
