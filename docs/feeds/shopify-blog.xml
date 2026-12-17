@@ -2,8 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:shopify-blog</id>
   <title>Shopify blog (site:shopify.com/blog/)</title>
-  <updated>2026-12-17T09:35:39Z</updated>
+  <updated>2026-12-17T16:01:34Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/shopify-blog.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:17838158421249028141</id>
+    <title>Shopify Retail Roundup (October 2026 - v11.17 &amp; 11.18)</title>
+    <link href="https://www.shopify.com/blog/shopify-retail-roundup-october-2026-v11-17-11-18" />
+    <published>2026-12-17T16:01:34Z</published>
+    <updated>2026-12-17T16:01:34Z</updated>
+    <summary>Shopify is always evolving, with new features and updates rolling out regularly to help retailers stay ahead—but keeping up shouldn't be a chore.</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:16661382522978930396</id>
     <title>https://www.shopify.com/blog/switching-costs?country=us&amp;lang=en</title>
@@ -773,13 +781,5 @@
     <published>2026-10-29T12:33:34Z</published>
     <updated>2026-10-29T12:33:34Z</updated>
     <summary>Test your business idea by starting with one product, using AI to find products and build your Shopify store, then learning from real customer ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:11487262277392595202</id>
-    <title>Introducing Shopify Protect: block fraud, not customers (2026)</title>
-    <link href="https://www.shopify.com/blog/introducing-shopify-protect" />
-    <published>2026-10-29T12:33:34Z</published>
-    <updated>2026-10-29T12:33:34Z</updated>
-    <summary>Fraud prevention and dispute management, built into Shopify—and much of it is already working on your store.</summary>
   </entry>
 </feed>
