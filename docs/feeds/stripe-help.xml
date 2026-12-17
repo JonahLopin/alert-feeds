@@ -2,8 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:stripe-help</id>
   <title>Stripe help (site:docs.stripe.com)</title>
-  <updated>2026-12-16T04:47:06Z</updated>
+  <updated>2026-12-17T20:37:02Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/stripe-help.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:6756084243002848419</id>
+    <title>Stripe Tax for QuickBooks Online</title>
+    <link href="https://docs.stripe.com/use-stripe-apps/quickbooks" />
+    <published>2026-12-17T20:37:02Z</published>
+    <updated>2026-12-17T20:37:02Z</updated>
+    <summary>Connect QuickBooks Online to Stripe Tax to calculate tax on your QuickBooks invoices and refund receipts. When you create or update an invoice or ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:13541059453226518074</id>
+    <title>Stripe Terminal app changelog</title>
+    <link href="https://docs.stripe.com/terminal/payments/ready-made-apps/changelog" />
+    <published>2026-12-17T20:37:02Z</published>
+    <updated>2026-12-17T20:37:02Z</updated>
+    <summary>This changelog covers the Stripe Terminal app for iOS and Android. Changes apply to both platforms unless noted otherwise. To install the app, ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:11702606122663280485</id>
+    <title>Delinquency recommendations - Stripe Documentation</title>
+    <link href="https://docs.stripe.com/radar/delinquency-recommendations" />
+    <published>2026-12-17T20:37:02Z</published>
+    <updated>2026-12-17T20:37:02Z</updated>
+    <summary>Stripe evaluates connected accounts using their delinquency risk, payment delinquency exposure, current risk controls, and funds already reserved.</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:6823175395226487261</id>
     <title>Accept a payment with GCash - Stripe Documentation</title>
@@ -779,29 +803,5 @@
     <published>2026-11-22T15:05:54Z</published>
     <updated>2026-11-22T15:05:54Z</updated>
     <summary>Only return installs made by this account. Only useful to an app developer filtering by its own app with its own key, whose list spans the accounts ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:5549223231104398598</id>
-    <title>Available payment methods change event - Stripe JS Reference</title>
-    <link href="https://docs.stripe.com/js/custom_checkout/element_events/on_availablepaymentmethodschange?type=payment" />
-    <published>2026-11-21T16:06:46Z</published>
-    <updated>2026-11-21T16:06:46Z</updated>
-    <summary>Triggered when the set of available payment methods changes. Also fires on initial render. Supported by paymentElement and expressCheckoutElement .</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:8912534622722914632</id>
-    <title>Save a customer's payment method when they use it for a - Stripe Documentation</title>
-    <link href="https://docs.stripe.com/payments/advanced/save-during-payment?payment-ui=elements" />
-    <published>2026-11-20T15:06:50Z</published>
-    <updated>2026-11-20T15:06:50Z</updated>
-    <summary>You can specify setup_future_usage on a PaymentIntent or Checkout Session to override the default behavior for saving payment methods. This ensures ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:9927258246175795157</id>
-    <title>Claimable Sandboxes | Stripe API Reference</title>
-    <link href="https://docs.stripe.com/api/v2/core/claimable-sandboxes" />
-    <published>2026-11-20T11:06:32Z</published>
-    <updated>2026-11-20T11:06:32Z</updated>
-    <summary>A claimable sandbox is a Stripe sandbox that a user can claim into a new or existing Stripe account through an onboarding link. You can prefill it ...</summary>
   </entry>
 </feed>
