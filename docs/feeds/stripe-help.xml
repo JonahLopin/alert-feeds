@@ -2,8 +2,48 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:stripe-help</id>
   <title>Stripe help (site:docs.stripe.com)</title>
-  <updated>2026-12-17T20:37:02Z</updated>
+  <updated>2026-12-18T03:54:47Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/stripe-help.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:9644536683886642917</id>
+    <title>Agentic payment detection | Stripe Documentation</title>
+    <link href="https://docs.stripe.com/agentic-commerce/concepts/agent-identification" />
+    <published>2026-12-18T03:54:47Z</published>
+    <updated>2026-12-18T03:54:47Z</updated>
+    <summary>Learn how Stripe uses agentic payment credentials, browser signals, and agent-presented identity to identify payments initiated by AI agents, ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:476586131679648270</id>
+    <title>Retrieve a Workflow Run | Stripe API Reference</title>
+    <link href="https://docs.stripe.com/api/v2/core/workflow-runs/retrieve?api-version=2026-03-25.preview" />
+    <published>2026-12-18T03:54:47Z</published>
+    <updated>2026-12-18T03:54:47Z</updated>
+    <summary>objectstring, value is "v2.core.workflow_run". String representing the object's type. Objects of the same type share the same value of the object ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:17868018539817742938</id>
+    <title>Pricing breakdown | Stripe Documentation</title>
+    <link href="https://docs.stripe.com/get-started/account/plans-and-fees/pricing/pricing-breakdown" />
+    <published>2026-12-18T03:54:47Z</published>
+    <updated>2026-12-18T03:54:47Z</updated>
+    <summary>Find your account's custom rates for processing payments, filter rates by country or currency, and learn where to look if a rate is missing.</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:12556241921961176398</id>
+    <title>Retention - Stripe Documentation</title>
+    <link href="https://docs.stripe.com/billing/retention" />
+    <published>2026-12-18T03:54:47Z</published>
+    <updated>2026-12-18T03:54:47Z</updated>
+    <summary>Use retention rules to present offers when customers try to cancel through the customer portal, and review performance metrics to see how many ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:10302697085373046353</id>
+    <title>Processing external network tokens - Stripe Documentation</title>
+    <link href="https://docs.stripe.com/processing-external-network-tokens" />
+    <published>2026-12-18T03:54:47Z</published>
+    <updated>2026-12-18T03:54:47Z</updated>
+    <summary>A network token is a non-sensitive, 16-digit numeric substitute for a “front-of-card” number (a primary account number, or PAN).</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:6756084243002848419</id>
     <title>Stripe Tax for QuickBooks Online</title>
@@ -763,45 +803,5 @@
     <published>2026-11-24T15:06:59Z</published>
     <updated>2026-11-24T15:06:59Z</updated>
     <summary>Accept payments with Apple Pay, Google Pay, and Link using the mobile Express Checkout Element and Checkout Sessions.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:15256528709145487243</id>
-    <title>The Financial Address Credit Simulation object | Stripe API Reference</title>
-    <link href="https://docs.stripe.com/api/v2/money-management/financial-addresses/credit-simulation/object?api-version=2026-08-26.preview" />
-    <published>2026-11-23T16:06:50Z</published>
-    <updated>2026-11-23T16:06:50Z</updated>
-    <summary>Attributes · objectstring, value is "financial_address_credit_simulation". String representing the object's type. · livemodeboolean. Has the value true ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:14470356167260800294</id>
-    <title>The Financial Address Generated Microdeposits object | Stripe API Reference</title>
-    <link href="https://docs.stripe.com/api/v2/money-management/financial-addresses/generated-microdeposits/object?api-version=2026-08-26.preview" />
-    <published>2026-11-23T16:06:50Z</published>
-    <updated>2026-11-23T16:06:50Z</updated>
-    <summary>Attributes · objectstring, value is "financial_address_generated_microdeposits". String representing the object's type. · amountsarray of objects. The ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:2461410179940075402</id>
-    <title>Payout Methods | Stripe API Reference</title>
-    <link href="https://docs.stripe.com/api/v2/money-management/payout-methods?api-version=2026-11-18.preview" />
-    <published>2026-11-23T04:08:44Z</published>
-    <updated>2026-11-23T04:08:44Z</updated>
-    <summary>Payout Methods v2 ... Use the PayoutMethods API to list and interact with PayoutMethod objects. ... Need help? Contact Support. Chat with Stripe ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:9094856020348867472</id>
-    <title>Add discounts - Stripe Documentation</title>
-    <link href="https://docs.stripe.com/payments/checkout/discounts?ui=elements" />
-    <published>2026-11-22T15:05:54Z</published>
-    <updated>2026-11-22T15:05:54Z</updated>
-    <summary>To create a promotion code, specify an existing coupon and any restrictions (for example, limiting it to a specific customer or customer_account). If ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:15809884256101718414</id>
-    <title>List all app installs | Stripe API Reference</title>
-    <link href="https://docs.stripe.com/api/apps/installs/list" />
-    <published>2026-11-22T15:05:54Z</published>
-    <updated>2026-11-22T15:05:54Z</updated>
-    <summary>Only return installs made by this account. Only useful to an app developer filtering by its own app with its own key, whose list spans the accounts ...</summary>
   </entry>
 </feed>
