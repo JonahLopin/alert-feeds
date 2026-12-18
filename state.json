@@ -2807,12 +2807,6 @@
    "summary": "Kaplan North America LLC couldn't convince a federal judge in Florida to dismiss a proposed class action alleging the online education company ...",
    "title": "Kaplan Unable to Ditch Proposed Class Action Over Data Breach - Bloomberg Law News"
   },
-  "tag:google.com,2013:googlealerts/feed:15259969602702000485": {
-   "first_seen": "2026-10-19T10:10:29Z",
-   "link": "https://news.bloomberglaw.com/business-and-practice/judge-rejects-baseless-doj-bid-to-recuse-from-golf-course-case",
-   "summary": "A federal judge rejected a Justice Department official's request to recuse herself from a court challenge to President Donald Trump's proposed ...",
-   "title": "Judge Rejects 'Baseless' DOJ Bid to Recuse From Golf Course Case"
-  },
   "tag:google.com,2013:googlealerts/feed:15260065661313777190": {
    "first_seen": "2026-10-20T20:46:25Z",
    "link": "https://news.bloomberglaw.com/business-and-practice/arkansas-foreign-crypto-mining-limits-get-appeals-court-review",
@@ -5422,12 +5416,6 @@
    "link": "https://news.bloomberglaw.com/business-and-practice/abortion-bans-may-be-on-way-out-in-arkansas-south-carolina",
    "summary": "Abortion bans that leave doctors uncertain over when they can terminate a pregnancy to save a woman's life or health may be on their way out in at ...",
    "title": "Abortion Bans May Be on Way Out in Arkansas, South Carolina - Bloomberg Law"
-  },
-  "tag:google.com,2013:googlealerts/feed:3547061765862345654": {
-   "first_seen": "2026-10-19T10:10:29Z",
-   "link": "https://news.bloomberglaw.com/business-and-practice/trumps-medicare-ai-push-raises-patient-data-privacy-concerns",
-   "summary": "The Trump administration's move to integrate artificial intelligence agents with Medicare patient data is facing concerns the tech push could put ...",
-   "title": "Trump's Medicare AI Push Raises Patient Data Privacy Concerns - Bloomberg Law News"
   },
   "tag:google.com,2013:googlealerts/feed:3554628269368039101": {
    "first_seen": "2026-10-19T11:09:28Z",
@@ -11620,6 +11608,12 @@
    "summary": "You can access your sandboxes using the account picker in the Dashboard. Test cards act as \u201cfake\u201d credit cards, and allow you to simulate the ...",
    "title": "Test card numbers - Stripe Documentation"
   },
+  "tag:google.com,2013:googlealerts/feed:10982309555800641609": {
+   "first_seen": "2026-12-18T10:19:03Z",
+   "link": "https://docs.stripe.com/disputes/use-smart-disputes",
+   "summary": "Use Smart Disputes to collect evidence and respond to disputes automatically. Stripe uses AI to automatically assemble tailored evidence packets ...",
+   "title": "Use Smart Disputes - Stripe Documentation"
+  },
   "tag:google.com,2013:googlealerts/feed:11078784993125785521": {
    "first_seen": "2026-11-30T14:07:54Z",
    "link": "https://docs.stripe.com/api/customer_portal/sessions?api-version=2026-11-18.preview",
@@ -11733,6 +11727,12 @@
    "link": "https://docs.stripe.com/connect/cross-border-payouts-to-recipients/compare-global-payouts",
    "summary": "Global Payouts: Send payouts directly from your platform's financial account to recipients' external bank accounts, debit cards, or crypto wallets.",
    "title": "Understand differences between Global Payouts and Connect cross-border"
+  },
+  "tag:google.com,2013:googlealerts/feed:12163969481713553590": {
+   "first_seen": "2026-12-18T10:19:03Z",
+   "link": "https://docs.stripe.com/payments/cards/account-funding-transactions",
+   "summary": "Use an AFT when you pull funds from one account using a card and transfer them to a non-merchant account without a purchase of goods or services. This ...",
+   "title": "Account Funding Transactions (AFTs) - Stripe Documentation"
   },
   "tag:google.com,2013:googlealerts/feed:12193415539161469489": {
    "first_seen": "2026-12-12T03:56:52Z",
@@ -12136,6 +12136,12 @@
    "summary": "Customize the Payment, Shipping Address, Express Checkout, and Currency Selector Elements in a mobile Checkout Sessions integration.",
    "title": "Customize Element appearance to match your iOS, Android, or React Native app"
   },
+  "tag:google.com,2013:googlealerts/feed:16181687865726464743": {
+   "first_seen": "2026-12-18T10:19:03Z",
+   "link": "https://docs.stripe.com/api/directory/inspect-results",
+   "summary": "The result of inspecting a single Stripe Directory entry. Was this section helpful?YesNo.",
+   "title": "Stripe Directory Inspect Results | Stripe API Reference"
+  },
   "tag:google.com,2013:googlealerts/feed:16183938699034417944": {
    "first_seen": "2026-10-23T22:44:13Z",
    "link": "https://docs.stripe.com/api/tax/transactions/object?api-version=2026-09-30.preview",
@@ -12165,6 +12171,12 @@
    "link": "https://docs.stripe.com/js/react_stripe_js/elements/other/card_element?__hsfp=2360849794&__hssc=106715356.1.1657929600448&__hstc=106715356.9b372105310aa9088ca8a0fedd073cda.1657929600445.1657929600446.1657929600447.1&__previewId=&__previewld=",
    "summary": "Applies custom CSS classes to the Element container. options object. Options for creating a card element.",
    "title": "CardElement - Stripe JS Reference"
+  },
+  "tag:google.com,2013:googlealerts/feed:1646272815046247783": {
+   "first_seen": "2026-12-18T10:19:03Z",
+   "link": "https://docs.stripe.com/payments/account-funding-transactions/overview",
+   "summary": "Common uses include transferring money between accounts, making person-to-person payments, and sending remittances. AFTs can also fund investment ...",
+   "title": "Compliance, costs, and limits for Account Funding Transactions - Stripe Documentation"
   },
   "tag:google.com,2013:googlealerts/feed:16485914212551374880": {
    "first_seen": "2026-10-19T22:44:10Z",
@@ -12393,6 +12405,12 @@
    "link": "https://docs.stripe.com/api/v2/money-management/inbound-fundings",
    "summary": "An InboundFunding represents an other-to-me pull movement into a FinancialAccount. Learn more about calling API v2 endpoints. Was this section helpful ...",
    "title": "Inbound Fundings v2 - Stripe API Reference"
+  },
+  "tag:google.com,2013:googlealerts/feed:2021839243584437919": {
+   "first_seen": "2026-12-18T10:19:03Z",
+   "link": "https://docs.stripe.com/disputes/evidence-library",
+   "summary": "Evidence libraries let you upload policy documents once and reuse the same files in multiple dispute responses. Your library might include your ...",
+   "title": "Manage your evidence library - Stripe Documentation"
   },
   "tag:google.com,2013:googlealerts/feed:2126024361365769354": {
    "first_seen": "2026-11-14T16:06:17Z",
@@ -12748,6 +12766,12 @@
    "summary": "You need preview access to accept GCash payments. Join the preview waitlist if your account doesn't have access. For a one-time payment, ...",
    "title": "Accept a payment with GCash - Stripe Documentation"
   },
+  "tag:google.com,2013:googlealerts/feed:6933891711159652449": {
+   "first_seen": "2026-12-18T10:19:03Z",
+   "link": "https://docs.stripe.com/payments/checkout/metronome-contracts",
+   "summary": "Create a Checkout Session that sells a Metronome contract, on its own or with a Stripe subscription, and creates the Metronome customer and ...",
+   "title": "Sign up customers for Metronome contracts with Checkout - Stripe Documentation"
+  },
   "tag:google.com,2013:googlealerts/feed:694856652413688570": {
    "first_seen": "2026-11-12T09:07:53Z",
    "link": "https://docs.stripe.com/api/v2/money-management/spending-mandates",
@@ -12819,6 +12843,12 @@
    "link": "https://docs.stripe.com/payments/gopay/accept-a-payment",
    "summary": "GoPay is a digital wallet payment method in Indonesia. When paying with GoPay, customers authenticate and approve payments using the GoPay or the ...",
    "title": "GoPay Payments | Stripe Documentation"
+  },
+  "tag:google.com,2013:googlealerts/feed:7666351954473402525": {
+   "first_seen": "2026-12-18T10:19:03Z",
+   "link": "https://docs.stripe.com/agentic-commerce/agents/link-agent-wallet/ucp-checkout",
+   "summary": "Contact Stripe to request UCP access for your application. Connect your agent to the customer's Link account. Run link-cli auth login , then ask the ...",
+   "title": "Enable in-agent shopping with Link CLI and Universal Commerce Protocol gateway"
   },
   "tag:google.com,2013:googlealerts/feed:7782481668965790516": {
    "first_seen": "2026-11-14T16:06:17Z",

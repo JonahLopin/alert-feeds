@@ -2,8 +2,64 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:stripe-help</id>
   <title>Stripe help (site:docs.stripe.com)</title>
-  <updated>2026-12-18T03:54:47Z</updated>
+  <updated>2026-12-18T10:19:03Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/stripe-help.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:7666351954473402525</id>
+    <title>Enable in-agent shopping with Link CLI and Universal Commerce Protocol gateway</title>
+    <link href="https://docs.stripe.com/agentic-commerce/agents/link-agent-wallet/ucp-checkout" />
+    <published>2026-12-18T10:19:03Z</published>
+    <updated>2026-12-18T10:19:03Z</updated>
+    <summary>Contact Stripe to request UCP access for your application. Connect your agent to the customer's Link account. Run link-cli auth login , then ask the ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:6933891711159652449</id>
+    <title>Sign up customers for Metronome contracts with Checkout - Stripe Documentation</title>
+    <link href="https://docs.stripe.com/payments/checkout/metronome-contracts" />
+    <published>2026-12-18T10:19:03Z</published>
+    <updated>2026-12-18T10:19:03Z</updated>
+    <summary>Create a Checkout Session that sells a Metronome contract, on its own or with a Stripe subscription, and creates the Metronome customer and ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:2021839243584437919</id>
+    <title>Manage your evidence library - Stripe Documentation</title>
+    <link href="https://docs.stripe.com/disputes/evidence-library" />
+    <published>2026-12-18T10:19:03Z</published>
+    <updated>2026-12-18T10:19:03Z</updated>
+    <summary>Evidence libraries let you upload policy documents once and reuse the same files in multiple dispute responses. Your library might include your ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:1646272815046247783</id>
+    <title>Compliance, costs, and limits for Account Funding Transactions - Stripe Documentation</title>
+    <link href="https://docs.stripe.com/payments/account-funding-transactions/overview" />
+    <published>2026-12-18T10:19:03Z</published>
+    <updated>2026-12-18T10:19:03Z</updated>
+    <summary>Common uses include transferring money between accounts, making person-to-person payments, and sending remittances. AFTs can also fund investment ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:16181687865726464743</id>
+    <title>Stripe Directory Inspect Results | Stripe API Reference</title>
+    <link href="https://docs.stripe.com/api/directory/inspect-results" />
+    <published>2026-12-18T10:19:03Z</published>
+    <updated>2026-12-18T10:19:03Z</updated>
+    <summary>The result of inspecting a single Stripe Directory entry. Was this section helpful?YesNo.</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:12163969481713553590</id>
+    <title>Account Funding Transactions (AFTs) - Stripe Documentation</title>
+    <link href="https://docs.stripe.com/payments/cards/account-funding-transactions" />
+    <published>2026-12-18T10:19:03Z</published>
+    <updated>2026-12-18T10:19:03Z</updated>
+    <summary>Use an AFT when you pull funds from one account using a card and transfer them to a non-merchant account without a purchase of goods or services. This ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:10982309555800641609</id>
+    <title>Use Smart Disputes - Stripe Documentation</title>
+    <link href="https://docs.stripe.com/disputes/use-smart-disputes" />
+    <published>2026-12-18T10:19:03Z</published>
+    <updated>2026-12-18T10:19:03Z</updated>
+    <summary>Use Smart Disputes to collect evidence and respond to disputes automatically. Stripe uses AI to automatically assemble tailored evidence packets ...</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:9644536683886642917</id>
     <title>Agentic payment detection | Stripe Documentation</title>
@@ -747,61 +803,5 @@
     <published>2026-11-24T15:06:59Z</published>
     <updated>2026-11-24T15:06:59Z</updated>
     <summary>Configure Stripe Tax and display tax totals in an iOS, Android, or React Native checkout.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:17405169582201715195</id>
-    <title>Accept a payment with the Express Checkout Element | Stripe Documentation</title>
-    <link href="https://docs.stripe.com/payments/mobile/checkout-sessions/express-checkout-element/accept-a-payment" />
-    <published>2026-11-24T15:06:59Z</published>
-    <updated>2026-11-24T15:06:59Z</updated>
-    <summary>Accept payments with the mobile Express Checkout Element and Checkout Sessions on iOS, Android, and React Native.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:17118433551393271666</id>
-    <title>Migrate from Payment Intents to Checkout Sessions | Stripe Documentation</title>
-    <link href="https://docs.stripe.com/payments/mobile/checkout-sessions/migrate-from-payment-intents" />
-    <published>2026-11-24T15:06:59Z</published>
-    <updated>2026-11-24T15:06:59Z</updated>
-    <summary>Mobile Checkout Elements manages your entire checkout flow, including line items, tax, shipping, and Adaptive Pricing.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:16555782908492164475</id>
-    <title>Build a checkout with Mobile Checkout Elements | Stripe Documentation</title>
-    <link href="https://docs.stripe.com/payments/mobile/checkout-sessions/build-a-checkout-page?platform=ios" />
-    <published>2026-11-24T15:06:59Z</published>
-    <updated>2026-11-24T15:06:59Z</updated>
-    <summary>Build an iOS, Android, or React Native checkout with the Currency Selector, Express Checkout, Shipping Address, and Payment Elements.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:1618088800798599508</id>
-    <title>Customize Element appearance to match your iOS, Android, or React Native app</title>
-    <link href="https://docs.stripe.com/payments/mobile/checkout-sessions/customize-appearance" />
-    <published>2026-11-24T15:06:59Z</published>
-    <updated>2026-11-24T15:06:59Z</updated>
-    <summary>Customize the Payment, Shipping Address, Express Checkout, and Currency Selector Elements in a mobile Checkout Sessions integration.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:15819518809448170948</id>
-    <title>Fulfill orders | Stripe Documentation</title>
-    <link href="https://docs.stripe.com/payments/mobile/checkout-sessions/fulfillment" />
-    <published>2026-11-24T15:06:59Z</published>
-    <updated>2026-11-24T15:06:59Z</updated>
-    <summary>Perform fulfillment only once per payment. Because of how this integration and the internet work, your fulfill_checkout function might be called ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:12736087503200193722</id>
-    <title>Let customers pay in their local currency | Stripe Documentation</title>
-    <link href="https://docs.stripe.com/payments/mobile/checkout-sessions/adaptive-pricing" />
-    <published>2026-11-24T15:06:59Z</published>
-    <updated>2026-11-24T15:06:59Z</updated>
-    <summary>Present localized prices and let eligible customers select their checkout currency in an iOS, Android, or React Native app.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:11529865616941110513</id>
-    <title>Express Checkout Element - Stripe Documentation</title>
-    <link href="https://docs.stripe.com/payments/mobile/checkout-sessions/express-checkout-element" />
-    <published>2026-11-24T15:06:59Z</published>
-    <updated>2026-11-24T15:06:59Z</updated>
-    <summary>Accept payments with Apple Pay, Google Pay, and Link using the mobile Express Checkout Element and Checkout Sessions.</summary>
   </entry>
 </feed>
