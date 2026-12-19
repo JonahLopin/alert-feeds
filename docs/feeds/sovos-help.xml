@@ -2,8 +2,40 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:sovos-help</id>
   <title>Sovos help (site:docs.sovos.com)</title>
-  <updated>2026-11-12T22:23:19Z</updated>
+  <updated>2026-12-19T15:46:14Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/sovos-help.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:897352188468303251</id>
+    <title>Change age check vendor - Sovos Docs</title>
+    <link href="https://docs.sovos.com/regulated-shipping/shipcompliant/account-settings/about-age-checks/change-age-check-vendor" />
+    <published>2026-12-19T15:46:14Z</published>
+    <updated>2026-12-19T15:46:14Z</updated>
+    <summary>A screenshot of the age check configuration screen in ShipCompliant showing age checks enabled. Select your preferred vendor and settings.</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:8506141868145827711</id>
+    <title>About Sovos SAF-T | Product Documentation Documentation</title>
+    <link href="https://docs.sovos.com/en/data-and-analytics/saf-t" />
+    <published>2026-12-19T15:46:14Z</published>
+    <updated>2026-12-19T15:46:14Z</updated>
+    <summary>SAF-T provides tax authorities with reliable accounting data in a consistent, readable, and easily verifiable XML-based format. This standardization ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:2809279144200914664</id>
+    <title>Add a legal entity | Product Documentation Documentation - Sovos Docs</title>
+    <link href="https://docs.sovos.com/en/filing/sales-tax-filing/account-setup/legal-entities/add-a-legal-entity" />
+    <published>2026-12-19T15:46:14Z</published>
+    <updated>2026-12-19T15:46:14Z</updated>
+    <summary>If your company or part of your company collects and reports sales and use tax separately from the organization already set up in Sales Tax Filing ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:17034417965891317834</id>
+    <title>Download a blank certificate | Product Documentation Documentation - Sovos Docs</title>
+    <link href="https://docs.sovos.com/en/tax-determination/certmanager/certificates" />
+    <published>2026-12-19T15:46:14Z</published>
+    <updated>2026-12-19T15:46:14Z</updated>
+    <summary>There are blank certificates for each state in CertManager that you can download and send to your customers to fill out.</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:3403612752090487832</id>
     <title>Create a credit memo from an invoice - Sovos Docs</title>
