@@ -2,8 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:shopify-blog</id>
   <title>Shopify blog (site:shopify.com/blog/)</title>
-  <updated>2026-12-19T19:29:58Z</updated>
+  <updated>2026-12-19T22:30:44Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/shopify-blog.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:15692422474555356472</id>
+    <title>PPC for Small Business: How To Set Up PPC Campaigns (2026) - Shopify</title>
+    <link href="https://www.shopify.com/blog/ppc-for-small-business" />
+    <published>2026-12-19T22:30:44Z</published>
+    <updated>2026-12-19T22:30:44Z</updated>
+    <summary>Pay-per-click advertising works by only charging when someone clicks your ad. Learn how to get started with a PPC strategy for small business.</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:3935665385199878946</id>
     <title>Summer Business Ideas: Warm-Weather Products for 2027 - Shopify</title>
@@ -777,12 +785,5 @@
     <published>2026-11-04T11:42:54Z</published>
     <updated>2026-11-04T11:42:54Z</updated>
     <summary>Study a Lean Canvas example and learn how to articulate your business idea''s strengths, weaknesses, and key assumptions.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:3059893791672315654</id>
-    <title>https://www.shopify.com/blog/variant-redesign?country=de&amp;lang=de</title>
-    <link href="https://www.shopify.com/blog/variant-redesign?country=de&amp;lang=de" />
-    <published>2026-11-03T22:06:06Z</published>
-    <updated>2026-11-03T22:06:06Z</updated>
   </entry>
 </feed>
