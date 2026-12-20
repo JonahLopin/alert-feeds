@@ -2,8 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:bloomberg-law-press</id>
   <title>Bloomberg Law press (site:news.bloomberglaw.com/business-and-practice/)</title>
-  <updated>2026-12-20T17:55:06Z</updated>
+  <updated>2026-12-20T21:04:46Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/bloomberg-law-press.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:18421114224438439940</id>
+    <title>Senate Passes College Sports Bill Limiting Coaches and Players</title>
+    <link href="https://news.bloomberglaw.com/business-and-practice/senate-passes-college-sports-bill-limiting-coaches-and-players" />
+    <published>2026-12-20T21:04:46Z</published>
+    <updated>2026-12-20T21:04:46Z</updated>
+    <summary>The US Senate early Sunday passed broad legislation to regulate college sports that puts a cap on coach buyouts, limits player transfers, ...</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:7099931518094305896</id>
     <title>Senate Confirms IRS Top Lawyer Gadwood, Tax Court Judge De Mello - Daily Tax Report ®</title>
@@ -795,13 +803,5 @@
     <published>2026-12-16T22:53:14Z</published>
     <updated>2026-12-16T22:53:14Z</updated>
     <summary>Kalshi Inc.'s clearinghouse for its prediction market platform sold unregistered securities — binary contracts tied to stock indexes and company ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:7410187610152774287</id>
-    <title>USPTO Allows Google Patent Challenge Despite Parallel Litigation - Bloomberg Law</title>
-    <link href="https://news.bloomberglaw.com/business-and-practice/uspto-allows-google-patent-challenge-despite-parallel-litigation" />
-    <published>2026-12-16T22:53:14Z</published>
-    <updated>2026-12-16T22:53:14Z</updated>
-    <summary>The US Patent and Trademark Office Director John Squires cleared Google LLC's patent challenge to advance to a decision by an agency tribunal in a ...</summary>
   </entry>
 </feed>
