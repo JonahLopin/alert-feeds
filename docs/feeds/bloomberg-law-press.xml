@@ -2,8 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:bloomberg-law-press</id>
   <title>Bloomberg Law press (site:news.bloomberglaw.com/business-and-practice/)</title>
-  <updated>2026-12-19T05:24:34Z</updated>
+  <updated>2026-12-20T07:03:34Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/bloomberg-law-press.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:6594526971440591480</id>
+    <title>Ohio Supreme Court Upholds Ban on Trans Care for Minors - Bloomberg Law News</title>
+    <link href="https://news.bloomberglaw.com/business-and-practice/ohio-supreme-court-upholds-ban-on-trans-care-for-minors" />
+    <published>2026-12-20T07:03:34Z</published>
+    <updated>2026-12-20T07:03:34Z</updated>
+    <summary>Ohio's ban on gender-affirming care for minors doesn't violate multiple sections of the state constitution as argued by transgender girls and ...</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:7330203737154225735</id>
     <title>Microsoft Accelerates Effort to Ward Off AI-Assisted Hacking (1) - Bloomberg Law News</title>
@@ -795,13 +803,5 @@
     <published>2026-12-16T22:53:14Z</published>
     <updated>2026-12-16T22:53:14Z</updated>
     <summary>A lawsuit from 10 states challenging a pair of OCC rules exempting national banks from state laws requiring interest payments on mortgage escrow ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:4370086989817389304</id>
-    <title>Kellogg 401(k) Arguments Home in on ERISA Interested Party Rules - Bloomberg Law</title>
-    <link href="https://news.bloomberglaw.com/business-and-practice/kellogg-401k-arguments-home-in-on-erisa-interested-party-rules" />
-    <published>2026-12-16T22:53:14Z</published>
-    <updated>2026-12-16T22:53:14Z</updated>
-    <summary>Sixth Circuit judges tasked with assessing Kellogg Co. retirement plan fee levels appeared focused Wednesday on how to write a post-argument ...</summary>
   </entry>
 </feed>

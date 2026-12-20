@@ -2,8 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:sap-financial-management-press</id>
   <title>SAP Financial Management press (site:news.sap.com)</title>
-  <updated>2026-12-18T16:22:45Z</updated>
+  <updated>2026-12-20T07:03:34Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/sap-financial-management-press.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:2524667046099750713</id>
+    <title>https://news.sap.com/author/jonaskolk/page/2//</title>
+    <link href="https://news.sap.com/author/jonaskolk/page/2//" />
+    <published>2026-12-20T07:03:34Z</published>
+    <updated>2026-12-20T07:03:34Z</updated>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:8373307462558547808</id>
     <title>From Carbon Copies to the Cloud: How Olymel's People-First HR Transformation Achieved ...</title>
@@ -791,13 +798,5 @@
     <link href="https://news.sap.com/australia/tag/banking/" />
     <published>2026-11-10T01:06:56Z</published>
     <updated>2026-11-10T01:06:56Z</updated>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:3849631387728910542</id>
-    <title>Gartner Names SAP a Leader in Service-Centric ERP</title>
-    <link href="https://news.sap.com/2026/11/sap-a-leader-2026-gartner-magic-quadrant-cloud-erp-service-centric-enterprises/" />
-    <published>2026-11-09T22:23:06Z</published>
-    <updated>2026-11-09T22:23:06Z</updated>
-    <summary>SAP is a Leader in the 2026 Gartner Magic Quadrant for Cloud ERP for Service-Centric Enterprises, marking five consecutive years.</summary>
   </entry>
 </feed>
