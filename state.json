@@ -599,12 +599,6 @@
    "summary": "The Ninth Circuit vacated the dismissal of wage claims against an Arizona-based chauffeured transportation company, ruling that the workers' ...",
    "title": "Ninth Circuit Backs Chauffeur Service Workers in Wage Suit - Bloomberg Law"
   },
-  "tag:google.com,2013:googlealerts/feed:11143726527177182797": {
-   "first_seen": "2026-10-21T00:26:51Z",
-   "link": "https://news.bloomberglaw.com/business-and-practice/meta-glasses-accused-of-secretly-recording-private-conversations",
-   "summary": "Meta Platforms Inc. was hit with a new privacy lawsuit alleging the company recorded a California man's private conversations via its AI-enabled ...",
-   "title": "Meta Glasses Accused of Secretly Recording Private Conversations - Bloomberg Law News"
-  },
   "tag:google.com,2013:googlealerts/feed:11151341491117217964": {
    "first_seen": "2026-11-27T12:10:30Z",
    "link": "https://news.bloomberglaw.com/business-and-practice/sidleys-grubman-says-the-new-m-a-lawyer-is-strategy-focused",
@@ -1084,12 +1078,6 @@
    "link": "https://news.bloomberglaw.com/business-and-practice/ethan-allen-names-former-neiman-marcus-executive-as-interim-ceo",
    "summary": "Ethan Allen Interiors Inc. has named former Neiman Marcus Group Ltd. executive Stefanie Tsen Ward as its interim chief executive officer and ...",
    "title": "Ethan Allen Names Former Neiman Marcus Executive as Interim CEO - Bloomberg Law"
-  },
-  "tag:google.com,2013:googlealerts/feed:12330901317052494081": {
-   "first_seen": "2026-10-20T23:10:01Z",
-   "link": "https://news.bloomberglaw.com/business-and-practice/flock-safety-increases-lobbying-spend-amid-bipartisan-backlash",
-   "summary": "Flock Safety poured $360000 into federal lobbying during the third quarter of the year, as broad privacy concerns over the company's automated ...",
-   "title": "Flock Safety Increases Lobbying Spend Amid Bipartisan Backlash - Bloomberg Government"
   },
   "tag:google.com,2013:googlealerts/feed:12355245906006998309": {
    "first_seen": "2026-10-22T20:11:46Z",
@@ -9395,6 +9383,12 @@
    "summary": "Unlike traditional retail stores, a consignment business doesn't purchase inventory upfront. That reduces the capital required to stock the store ...",
    "title": "How to Start a Consignment Shop: Step-by-Step Guide - Lightspeed"
   },
+  "tag:google.com,2013:googlealerts/feed:7174683923859785067": {
+   "first_seen": "2026-12-20T01:24:28Z",
+   "link": "https://www.lightspeedhq.com/blog/retail-ai-done-right/",
+   "summary": "Check out Lightspeed's POS blog for ideas on how to run your retail business, whats trending in the restaurant industry, and eCommerce news.",
+   "title": "Retail AI Done Right: Balancing Smart Automation with Human Connection - Lightspeed"
+  },
   "tag:google.com,2013:googlealerts/feed:9399127668556057935": {
    "first_seen": "2026-11-17T12:44:20Z",
    "link": "https://www.lightspeedhq.com/blog/sales-promotion-types/",
@@ -11680,12 +11674,6 @@
    "summary": "Check data availability, create report runs, and download CSV results with the Reports v1 API. Automate reporting with webhook notifications.",
    "title": "Run a report from the Reports v1 API - Stripe Documentation"
   },
-  "tag:google.com,2013:googlealerts/feed:12527214962471402690": {
-   "first_seen": "2026-10-20T22:44:24Z",
-   "link": "https://docs.stripe.com/api/reserve/release?api-version=2026-09-30.preview",
-   "summary": "ReserveReleases represent the release of funds from a ReserveHold. Was this section helpful?YesNo. EndpointsEvents. More.",
-   "title": "Reserve Releases | Stripe API Reference"
-  },
   "tag:google.com,2013:googlealerts/feed:12556241921961176398": {
    "first_seen": "2026-12-18T03:54:47Z",
    "link": "https://docs.stripe.com/billing/retention",
@@ -11866,12 +11854,6 @@
    "summary": "How it works. The following card flow shows a checkout served by the seller. The agent sends a shared payment token (SPT) in the Complete Checkout ...",
    "title": "Stripe Payments handler for UCP"
   },
-  "tag:google.com,2013:googlealerts/feed:1466521222168124325": {
-   "first_seen": "2026-10-20T22:44:24Z",
-   "link": "https://docs.stripe.com/agentic-commerce/sellers/use-cases/retail/catalog",
-   "summary": "Export your agentic commerce catalog feed, prevent out-of-stock and price failures with a price and availability hook, and offer promotions ...",
-   "title": "Share your catalog with agents | Stripe Documentation"
-  },
   "tag:google.com,2013:googlealerts/feed:14671636141904895279": {
    "first_seen": "2026-11-04T18:43:24Z",
    "link": "https://docs.stripe.com/issuing/stablecoin-cards/funding-strategies",
@@ -11907,12 +11889,6 @@
    "link": "https://docs.stripe.com/payments/checkout/dynamically-update-line-items?ui=checkout-form",
    "summary": "This guide demonstrates how to update line items to upsell a subscription, but you can also: Check inventory: Run inventory checks and holds when ...",
    "title": "Dynamically update line items | Stripe Documentation"
-  },
-  "tag:google.com,2013:googlealerts/feed:15029214710669861825": {
-   "first_seen": "2026-10-20T22:44:24Z",
-   "link": "https://docs.stripe.com/api/events/object?api-version=2026-05-27.preview",
-   "summary": "updated ). If an array attribute has any updated elements, this object contains the entire array. In Stripe API versions 2017-04-06 or earlier, an ...",
-   "title": "The Event object | Stripe API Reference"
   },
   "tag:google.com,2013:googlealerts/feed:15131999441799509829": {
    "first_seen": "2026-11-12T09:07:53Z",
@@ -12280,12 +12256,6 @@
    "summary": "API Reference ... The Stripe API is organized around REST. Our API has predictable resource-oriented URLs, accepts form-encoded request bodies, returns ...",
    "title": "Stripe API Reference"
   },
-  "tag:google.com,2013:googlealerts/feed:18392163744034660140": {
-   "first_seen": "2026-10-20T22:44:24Z",
-   "link": "https://docs.stripe.com/api/v2/money-management/payout-methods?api-version=2026-09-30.preview",
-   "summary": "Payout Methods v2 ... Use the PayoutMethods API to list and interact with PayoutMethod objects. ... Need help? Contact Support. Chat with Stripe ...",
-   "title": "Payout Methods | Stripe API Reference"
-  },
   "tag:google.com,2013:googlealerts/feed:1999520579149050143": {
    "first_seen": "2026-11-12T09:07:53Z",
    "link": "https://docs.stripe.com/api/v2/money-management/inbound-fundings",
@@ -12628,12 +12598,6 @@
    "summary": "Need help? Contact Support. Chat with Stripe developers on Discord. Check out our changelog.",
    "title": "Earned Credits v2 - Stripe API Reference"
   },
-  "tag:google.com,2013:googlealerts/feed:6471659853664775720": {
-   "first_seen": "2026-10-20T22:44:24Z",
-   "link": "https://docs.stripe.com/api/reporting/report_run/object?api-version=2026-08-26.preview",
-   "summary": "parameters.interval_endnullable timestamp. Ending timestamp of data to be included in the report run. Can be any UTC timestamp between 1 second after ...",
-   "title": "The Report Run object | Stripe API Reference"
-  },
   "tag:google.com,2013:googlealerts/feed:6607998940637392025": {
    "first_seen": "2026-11-17T15:07:11Z",
    "link": "https://docs.stripe.com/api/crypto/onramp_transaction_limits?api-version=2026-08-26.preview",
@@ -12669,12 +12633,6 @@
    "link": "https://docs.stripe.com/payments/vault",
    "summary": "Learn how Stripe Vault stores payment credentials for future payments, other processors, and AI agent purchases.",
    "title": "Stripe Vault"
-  },
-  "tag:google.com,2013:googlealerts/feed:7098977794028413137": {
-   "first_seen": "2026-10-20T22:44:24Z",
-   "link": "https://docs.stripe.com/api/prices?api-version=2026-09-30.preview",
-   "summary": "Prices define the unit cost, currency, and (optional) billing cycle for both recurring and one-time purchases of products. Products help you track ...",
-   "title": "Prices | Stripe API Reference"
   },
   "tag:google.com,2013:googlealerts/feed:7214175324765221050": {
    "first_seen": "2026-11-12T09:07:53Z",
@@ -12862,12 +12820,6 @@
    "summary": "List the LLM guidance URLs for your project's active providers, and sync each provider's guidance into a local agent skill file for AI coding ...",
    "title": "stripe projects llm-context - Stripe CLI Reference"
   },
-  "tag:google.com,2013:googlealerts/feed:941256059425004100": {
-   "first_seen": "2026-10-20T22:44:24Z",
-   "link": "https://docs.stripe.com/api/country_specs?api-version=2026-07-29.preview",
-   "summary": "Stripe needs to collect certain pieces of information about each account created. These requirements can differ depending on the account's country.",
-   "title": "Country Specs | Stripe API Reference"
-  },
   "tag:google.com,2013:googlealerts/feed:9423302477549010415": {
    "first_seen": "2026-11-04T18:43:24Z",
    "link": "https://docs.stripe.com/issuing/bridge-stablecoin-cards/noncustodial-wallets",
@@ -12904,12 +12856,6 @@
    "summary": "Visa non-fraud and Mastercard: The issuing bank elevates the case to the card network for a final, binding decision. Issuers have a finite window (10 ...",
    "title": "Manage disputes through pre-arbitration and - Stripe Documentation"
   },
-  "tag:google.com,2013:googlealerts/feed:9850902256530377436": {
-   "first_seen": "2026-10-20T22:44:24Z",
-   "link": "https://docs.stripe.com/api/issuing/transactions/object?api-version=2026-09-30.preview",
-   "summary": "network_data.transaction_idnullable string. Unique identifier for the authorization assigned by the card network used to match subsequent messages, ...",
-   "title": "The Transaction object | Stripe API Reference"
-  },
   "tag:google.com,2013:googlealerts/feed:9873323962846185244": {
    "first_seen": "2026-10-29T19:42:55Z",
    "link": "https://docs.stripe.com/tax/subscriptions/automatic-tax-default",
@@ -12921,12 +12867,6 @@
    "link": "https://docs.stripe.com/api/v2/money-management/transaction-entries?api-version=2026-10-28.preview",
    "summary": "TransactionEntries model funds moving between availability states for a given Transaction. Learn more about calling API v2 endpoints. Was this section ...",
    "title": "Transaction Entries | Stripe API Reference"
-  },
-  "tag:google.com,2013:googlealerts/feed:9904860476252276244": {
-   "first_seen": "2026-10-20T22:44:24Z",
-   "link": "https://docs.stripe.com/api/subscription_items?api-version=2026-08-26.preview",
-   "summary": "Subscription items allow you to create customer subscriptions with more than one plan, making it easy to represent complex billing relationships.",
-   "title": "Subscription Items | Stripe API Reference"
   },
   "tag:google.com,2013:googlealerts/feed:9906894717758655181": {
    "first_seen": "2026-12-03T16:51:23Z",
