@@ -2,8 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:shopify-blog</id>
   <title>Shopify blog (site:shopify.com/blog/)</title>
-  <updated>2026-12-19T22:30:44Z</updated>
+  <updated>2026-12-21T06:15:51Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/shopify-blog.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:10543828991425996993</id>
+    <title>https://www.shopify.com/blog/crm-pos?lang=en</title>
+    <link href="https://www.shopify.com/blog/crm-pos?lang=en" />
+    <published>2026-12-21T06:15:51Z</published>
+    <updated>2026-12-21T06:15:51Z</updated>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:15692422474555356472</id>
     <title>PPC for Small Business: How To Set Up PPC Campaigns (2026) - Shopify</title>
@@ -777,13 +784,5 @@
     <published>2026-11-05T07:08:07Z</published>
     <updated>2026-11-05T07:08:07Z</updated>
     <summary>Limited liability companies (LLCs) allocate ownership in the form of membership interests, which members can divide however they agree, as outlined in ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:17101387910247435393</id>
-    <title>Lean Canvas Example: How To Use a Lean Canvas Template (2026) - Shopify</title>
-    <link href="https://www.shopify.com/blog/lean-canvas-example" />
-    <published>2026-11-04T11:42:54Z</published>
-    <updated>2026-11-04T11:42:54Z</updated>
-    <summary>Study a Lean Canvas example and learn how to articulate your business idea''s strengths, weaknesses, and key assumptions.</summary>
   </entry>
 </feed>
