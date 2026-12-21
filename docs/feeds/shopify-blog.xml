@@ -2,8 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:shopify-blog</id>
   <title>Shopify blog (site:shopify.com/blog/)</title>
-  <updated>2026-12-21T06:15:51Z</updated>
+  <updated>2026-12-21T22:50:07Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/shopify-blog.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:6545266117551203418</id>
+    <title>https://www.shopify.com/blog/authors/brinda-gulati?page=after%3AeyJsYXN0X2lkIjo1NTg5MDIzMTI5OTQsImxhc3RfdmFsdWUiOjE3MjY2NDQ2MDAwMDAsIm9mZnNldCI6NDl9</title>
+    <link href="https://www.shopify.com/blog/authors/brinda-gulati?page=after%3AeyJsYXN0X2lkIjo1NTg5MDIzMTI5OTQsImxhc3RfdmFsdWUiOjE3MjY2NDQ2MDAwMDAsIm9mZnNldCI6NDl9" />
+    <published>2026-12-21T22:50:07Z</published>
+    <updated>2026-12-21T22:50:07Z</updated>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:10543828991425996993</id>
     <title>https://www.shopify.com/blog/crm-pos?lang=en</title>
@@ -776,13 +783,5 @@
     <published>2026-11-05T07:08:07Z</published>
     <updated>2026-11-05T07:08:07Z</updated>
     <summary>Follow this guide to leverage customer experience as a competitive advantage, with tips for creating high-quality CX and metrics to track success.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:12359589577502882011</id>
-    <title>Business Entity Definition and How To Choose (2026) - Shopify</title>
-    <link href="https://www.shopify.com/blog/business-entity-definition" />
-    <published>2026-11-05T07:08:07Z</published>
-    <updated>2026-11-05T07:08:07Z</updated>
-    <summary>Limited liability companies (LLCs) allocate ownership in the form of membership interests, which members can divide however they agree, as outlined in ...</summary>
   </entry>
 </feed>

@@ -2,8 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:stripe-help</id>
   <title>Stripe help (site:docs.stripe.com)</title>
-  <updated>2026-12-21T15:44:12Z</updated>
+  <updated>2026-12-21T22:50:07Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/stripe-help.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:916180226481073951</id>
+    <title>Stripe JS Reference</title>
+    <link href="https://docs.stripe.com/js/deprecated/handle_card_payment_element?client_id=1847728353.1786233602&amp;session_id=1786233602" />
+    <published>2026-12-21T22:50:07Z</published>
+    <updated>2026-12-21T22:50:07Z</updated>
+    <summary>when the customer submits your payment form. It will gather payment information from the element, which can be a card or cardNumber element, along ...</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:6220025998264799990</id>
     <title>Jaywan | Stripe Documentation</title>
@@ -795,13 +803,5 @@
     <published>2026-11-25T16:09:08Z</published>
     <updated>2026-11-25T16:09:08Z</updated>
     <summary>You can customize the default settings for the minimum and maximum quantities allowed by setting adjustable_quantity.minimum and adjustable_quantity.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:17546008944592561852</id>
-    <title>Consolidate subscription invoices - Stripe Documentation</title>
-    <link href="https://docs.stripe.com/billing/subscriptions/consolidate-subscription-invoices" />
-    <published>2026-11-25T16:09:08Z</published>
-    <updated>2026-11-25T16:09:08Z</updated>
-    <summary>Use Billing Groups to consolidate charges from multiple subscriptions for the same customer. A group controls the invoice schedule, payment method ...</summary>
   </entry>
 </feed>
