@@ -2,8 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:bloomberg-law-press</id>
   <title>Bloomberg Law press (site:news.bloomberglaw.com/business-and-practice/)</title>
-  <updated>2026-12-20T21:04:46Z</updated>
+  <updated>2026-12-21T00:28:44Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/bloomberg-law-press.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:14599170188328118121</id>
+    <title>Microsoft's Nadella Urges Cheap AI Access for Cyber Defenders - Bloomberg Law News</title>
+    <link href="https://news.bloomberglaw.com/business-and-practice/microsofts-nadella-urges-cheap-ai-access-for-cyber-defenders" />
+    <published>2026-12-21T00:28:44Z</published>
+    <updated>2026-12-21T00:28:44Z</updated>
+    <summary>Microsoft Corp. Chief Executive Officer Satya Nadella called for giving cybersecurity defenders early access to the most advanced artificial ...</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:18421114224438439940</id>
     <title>Senate Passes College Sports Bill Limiting Coaches and Players</title>
@@ -795,13 +803,5 @@
     <published>2026-12-16T22:53:14Z</published>
     <updated>2026-12-16T22:53:14Z</updated>
     <summary>A Houston ordinance barring police from contacting federal immigration officials about a person in custody is unconstitutional, the US Justice ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:8222926312346109703</id>
-    <title>Kalshi's Stock-Based Contracts Draw Unregistered Securities Suit - Bloomberg Law News</title>
-    <link href="https://news.bloomberglaw.com/business-and-practice/kalshis-stock-based-contracts-draw-unregistered-securities-suit" />
-    <published>2026-12-16T22:53:14Z</published>
-    <updated>2026-12-16T22:53:14Z</updated>
-    <summary>Kalshi Inc.'s clearinghouse for its prediction market platform sold unregistered securities — binary contracts tied to stock indexes and company ...</summary>
   </entry>
 </feed>
