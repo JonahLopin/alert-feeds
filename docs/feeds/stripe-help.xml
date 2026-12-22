@@ -2,8 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:stripe-help</id>
   <title>Stripe help (site:docs.stripe.com)</title>
-  <updated>2026-12-22T03:40:30Z</updated>
+  <updated>2026-12-22T17:54:58Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/stripe-help.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:6626650290376211101</id>
+    <title>The Authorization object | Stripe API Reference</title>
+    <link href="https://docs.stripe.com/api/financial_connections/authorizations/object?api-version=2026-06-24.dahlia" />
+    <published>2026-12-22T17:54:58Z</published>
+    <updated>2026-12-22T17:54:58Z</updated>
+    <summary>idstring. Unique identifier for the object. · objectstring. String representing the object's type. · institution_namestring. The name of the institution ...</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:2264690552229639660</id>
     <title>Activity Logs | Stripe API Reference</title>
@@ -795,13 +803,5 @@
     <published>2026-11-26T15:07:02Z</published>
     <updated>2026-11-26T15:07:02Z</updated>
     <summary>Change your app's ID in the Dashboard or with the Stripe Apps CLI. Prepare links, OAuth redirect URLs, and uploads, understand which settings stay ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:11194437031287616782</id>
-    <title>Billing Evaluations | Stripe API Reference</title>
-    <link href="https://docs.stripe.com/api/radar/billing-evaluation?api-version=2026-11-18.preview" />
-    <published>2026-11-25T21:06:24Z</published>
-    <updated>2026-11-25T21:06:24Z</updated>
-    <summary>Billing Evaluations represent Stripe Radar's assessment of the non-payment abuse risk of an upcoming charge. Unlike a Payment Evaluation, a billing ...</summary>
   </entry>
 </feed>
