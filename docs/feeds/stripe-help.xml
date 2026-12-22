@@ -2,8 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:stripe-help</id>
   <title>Stripe help (site:docs.stripe.com)</title>
-  <updated>2026-12-21T22:50:07Z</updated>
+  <updated>2026-12-22T03:40:30Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/stripe-help.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:2264690552229639660</id>
+    <title>Activity Logs | Stripe API Reference</title>
+    <link href="https://docs.stripe.com/api/v2/iam/activity-logs?api-version=2026-10-28.preview" />
+    <published>2026-12-22T03:40:30Z</published>
+    <updated>2026-12-22T03:40:30Z</updated>
+    <summary>An activity log records a single action performed on an account. Learn more about calling API v2 endpoints. Was this section helpful?YesNo.</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:916180226481073951</id>
     <title>Stripe JS Reference</title>
@@ -795,13 +803,5 @@
     <published>2026-11-25T21:06:24Z</published>
     <updated>2026-11-25T21:06:24Z</updated>
     <summary>Billing Evaluations represent Stripe Radar's assessment of the non-payment abuse risk of an upcoming charge. Unlike a Payment Evaluation, a billing ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:3805035154861177325</id>
-    <title>Make line item quantities adjustable - Stripe Documentation</title>
-    <link href="https://docs.stripe.com/payments/checkout/adjustable-quantity?ui=elements" />
-    <published>2026-11-25T16:09:08Z</published>
-    <updated>2026-11-25T16:09:08Z</updated>
-    <summary>You can customize the default settings for the minimum and maximum quantities allowed by setting adjustable_quantity.minimum and adjustable_quantity.</summary>
   </entry>
 </feed>
