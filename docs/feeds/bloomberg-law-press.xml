@@ -2,8 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:bloomberg-law-press</id>
   <title>Bloomberg Law press (site:news.bloomberglaw.com/business-and-practice/)</title>
-  <updated>2026-12-23T03:04:26Z</updated>
+  <updated>2026-12-23T10:21:02Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/bloomberg-law-press.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:2955202659529439918</id>
+    <title>Finra Challengers Aim at Wall Street Watchdog's Enforcement Role - Bloomberg Law</title>
+    <link href="https://news.bloomberglaw.com/business-and-practice/finra-challengers-aim-at-wall-street-watchdogs-enforcement-role" />
+    <published>2026-12-23T10:21:02Z</published>
+    <updated>2026-12-23T10:21:02Z</updated>
+    <summary>A “nominally private” Wall Street regulator wields “significant executive authority” and should either be subject to constitutional constraints or ...</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:7367671161768468851</id>
     <title>Bitcoin Surges After Anthropic Research on Quantum Threat - Bloomberg Law</title>
@@ -795,13 +803,5 @@
     <published>2026-12-18T20:47:12Z</published>
     <updated>2026-12-18T20:47:12Z</updated>
     <summary>Royal Caribbean Cruises Ltd. employees can go to trial in a lawsuit challenging a redesign of their 401(k) plan's investment lineup, ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:1810620163041600805</id>
-    <title>DC Asks Court to Block Upcoming Board Meeting on Trump Projects</title>
-    <link href="https://news.bloomberglaw.com/business-and-practice/dc-asks-court-to-block-upcoming-board-meeting-on-trump-projects" />
-    <published>2026-12-18T20:47:12Z</published>
-    <updated>2026-12-18T20:47:12Z</updated>
-    <summary>Washington's top attorney has asked a federal judge to block a federal planning board's scheduled vote on several of President Donald Trump's ...</summary>
   </entry>
 </feed>
