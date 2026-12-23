@@ -2,8 +2,40 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:stripe-help</id>
   <title>Stripe help (site:docs.stripe.com)</title>
-  <updated>2026-12-23T03:04:26Z</updated>
+  <updated>2026-12-23T22:08:58Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/stripe-help.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:3496623973608870594</id>
+    <title>List Outbound Setup Intents | Stripe API Reference</title>
+    <link href="https://docs.stripe.com/api/v2/money-management/outbound-setup-intents/list?api-version=2026-09-30.preview" />
+    <published>2026-12-23T22:08:58Z</published>
+    <updated>2026-12-23T22:08:58Z</updated>
+    <summary>When the outbound setup intent is created, it begins in this status if no payout_method_data is provided. The outbound setup intent will also ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:2518088130633247165</id>
+    <title>Connected Accounts | Stripe API Reference</title>
+    <link href="https://docs.stripe.com/api/connected-accounts?api-version=2026-10-28.preview" />
+    <published>2026-12-23T22:08:58Z</published>
+    <updated>2026-12-23T22:08:58Z</updated>
+    <summary>The connected account ID is set per-request. Methods on the returned object reuse the same account ID. Related guide: Making API calls for connected ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:17205706015005084200</id>
+    <title>The Risk Intelligence object | Stripe API Reference</title>
+    <link href="https://docs.stripe.com/api/financial-connections/risk-intelligence/object?api-version=2026-12-16.preview" />
+    <published>2026-12-23T22:08:58Z</published>
+    <updated>2026-12-23T22:08:58Z</updated>
+    <summary>The funds available to the account holder. Typically this is the current balance after subtracting any outbound pending transactions and adding ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:14788521593577301433</id>
+    <title>Bizum 支付| Stripe 文档</title>
+    <link href="https://docs.stripe.com/payments/bizum?locale=zh-CN" />
+    <published>2026-12-23T22:08:58Z</published>
+    <updated>2026-12-23T22:08:58Z</updated>
+    <summary>Bizum is a real-time payment system in Spain. When making a payment with Bizum, the buyer enters the phone number they've registered with Bizum ...</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:3993501038442978440</id>
     <title>Stripe CLI Reference</title>
@@ -771,37 +803,5 @@
     <published>2026-12-03T16:51:23Z</published>
     <updated>2026-12-03T16:51:23Z</updated>
     <summary>Filter for Transactions created by a specific flow object. This filter only supports filtering by the flow object's ID, such as ibt_123 for an ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:2374726491685666464</id>
-    <title>The Credit Balance Summary object | Stripe API Reference</title>
-    <link href="https://docs.stripe.com/api/billing/credit-balance-summary/object?api-version=2026-11-18.preview" />
-    <published>2026-11-30T14:07:54Z</published>
-    <updated>2026-11-30T14:07:54Z</updated>
-    <summary>Billing credit balance that is available for use by the customer. This is equal to ledger balance less any expired billing credits for which ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:1589057636914315503</id>
-    <title>The Business Profile object | Stripe API Reference</title>
-    <link href="https://docs.stripe.com/api/v2/network/business-profiles/object?api-version=2026-10-28.preview" />
-    <published>2026-11-30T14:07:54Z</published>
-    <updated>2026-11-30T14:07:54Z</updated>
-    <summary>idstring. The ID of the Stripe business profile; also known as the Network ID. · objectstring, value is "v2.network.business_profile" · brandingnullable ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:11078784993125785521</id>
-    <title>Customer Portal Sessions | Stripe API Reference</title>
-    <link href="https://docs.stripe.com/api/customer_portal/sessions?api-version=2026-11-18.preview" />
-    <published>2026-11-30T14:07:54Z</published>
-    <updated>2026-11-30T14:07:54Z</updated>
-    <summary>The Billing customer portal is a Stripe-hosted UI for subscription and billing management. A portal configuration describes the functionality and ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:3857605702310735743</id>
-    <title>Collect customer names - Stripe Documentation</title>
-    <link href="https://docs.stripe.com/payments/checkout/name-collection?ui=elements" />
-    <published>2026-11-27T16:07:30Z</published>
-    <updated>2026-11-27T16:07:30Z</updated>
-    <summary>Enable name collection. Server-side. Create a Checkout Session and specify name collection settings. To enable name collection, configure the ...</summary>
   </entry>
 </feed>
