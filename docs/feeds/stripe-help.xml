@@ -2,8 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:stripe-help</id>
   <title>Stripe help (site:docs.stripe.com)</title>
-  <updated>2026-12-22T17:54:58Z</updated>
+  <updated>2026-12-23T03:04:26Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/stripe-help.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:3993501038442978440</id>
+    <title>Stripe CLI Reference</title>
+    <link href="https://docs.stripe.com/cli?__cf_chl_captcha_tk__=pmd_xWp7ZY2ij_8dkek_sxYFkalc5H8iDipDsrY0VXwc3TQ-1632481623-0-gqNtZGzNAxCjcnBszQ0l" />
+    <published>2026-12-23T03:04:26Z</published>
+    <updated>2026-12-23T03:04:26Z</updated>
+    <summary>Tail API request logs in real time. Securely test webhooks without relying on third-party tunneling software. Send transfers to Stripe profiles with ...</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:6626650290376211101</id>
     <title>The Authorization object | Stripe API Reference</title>
@@ -795,13 +803,5 @@
     <published>2026-11-27T16:07:30Z</published>
     <updated>2026-11-27T16:07:30Z</updated>
     <summary>Enable name collection. Server-side. Create a Checkout Session and specify name collection settings. To enable name collection, configure the ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:1063229078087947957</id>
-    <title>Change your app's ID - Stripe Documentation</title>
-    <link href="https://docs.stripe.com/stripe-apps/change-app-id" />
-    <published>2026-11-26T15:07:02Z</published>
-    <updated>2026-11-26T15:07:02Z</updated>
-    <summary>Change your app's ID in the Dashboard or with the Stripe Apps CLI. Prepare links, OAuth redirect URLs, and uploads, understand which settings stay ...</summary>
   </entry>
 </feed>
