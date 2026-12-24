@@ -2,8 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:sap-financial-management-press</id>
   <title>SAP Financial Management press (site:news.sap.com)</title>
-  <updated>2026-12-22T22:44:11Z</updated>
+  <updated>2026-12-24T09:49:44Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/sap-financial-management-press.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:11194426642916430007</id>
+    <title>https://news.sap.com/wp-admin/*</title>
+    <link href="https://news.sap.com/wp-admin/*" />
+    <published>2026-12-24T09:49:44Z</published>
+    <updated>2026-12-24T09:49:44Z</updated>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:13808661060116814738</id>
     <title>Pigment Archives - SAP News Center</title>
@@ -791,13 +798,5 @@
     <published>2026-11-12T00:43:25Z</published>
     <updated>2026-11-12T00:43:25Z</updated>
     <summary>Find out how ABAP platform is transforming the way enterprises leverage agentic AI with insights from SAP's Sonja Liénard. Read more.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:9590611372424474111</id>
-    <title>AI Raises the Cyber Stakes for African Enterprises - SAP Africa News Center</title>
-    <link href="https://news.sap.com/africa/2026/11/ai-raises-the-cyber-stakes-for-african-enterprises/" />
-    <published>2026-11-11T00:17:26Z</published>
-    <updated>2026-11-11T00:17:26Z</updated>
-    <summary>With the right governance, trusted data foundations and human oversight, AI can also become one of the most powerful tools organisations have to ...</summary>
   </entry>
 </feed>
