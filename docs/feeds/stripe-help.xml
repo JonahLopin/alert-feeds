@@ -2,8 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:stripe-help</id>
   <title>Stripe help (site:docs.stripe.com)</title>
-  <updated>2026-12-23T22:08:58Z</updated>
+  <updated>2026-12-25T02:38:19Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/stripe-help.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:15542309545261410269</id>
+    <title>update the Stripe CLI</title>
+    <link href="https://docs.stripe.com/cli/update" />
+    <published>2026-12-25T02:38:19Z</published>
+    <updated>2026-12-25T02:38:19Z</updated>
+    <summary>Get started · Accounts and Sandboxes · Events · API resources and HTTP · Docs and help · Additional Commands · CLI Plugins · Plugin: Stripe Projects.</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:3496623973608870594</id>
     <title>List Outbound Setup Intents | Stripe API Reference</title>
@@ -795,13 +803,5 @@
     <published>2026-12-03T16:51:23Z</published>
     <updated>2026-12-03T16:51:23Z</updated>
     <summary>Search, filter, and sort custom object records for a selected schema version with operators tailored to different field types.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:5745135730907701924</id>
-    <title>List Transactions | Stripe API Reference</title>
-    <link href="https://docs.stripe.com/api/v2/money-management/transactions/list?api-version=preview" />
-    <published>2026-12-03T16:51:23Z</published>
-    <updated>2026-12-03T16:51:23Z</updated>
-    <summary>Filter for Transactions created by a specific flow object. This filter only supports filtering by the flow object's ID, such as ibt_123 for an ...</summary>
   </entry>
 </feed>
