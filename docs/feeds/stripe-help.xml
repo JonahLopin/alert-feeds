@@ -2,8 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:stripe-help</id>
   <title>Stripe help (site:docs.stripe.com)</title>
-  <updated>2026-12-25T16:49:30Z</updated>
+  <updated>2026-12-25T21:48:59Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/stripe-help.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:12641211932916281003</id>
+    <title>stripe reauth - cli</title>
+    <link href="https://docs.stripe.com/cli/reauth?__from__=talkingdev" />
+    <published>2026-12-25T21:48:59Z</published>
+    <updated>2026-12-25T21:48:59Z</updated>
+    <summary>Reauthorize the current session to change its permissions, or authorize additional accounts or sandboxes. This command opens the Stripe Dashboard, ...</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:5828570576785798668</id>
     <title>stripe completion [--shell &lt;platform&gt;] - Stripe CLI Reference</title>
@@ -795,13 +803,5 @@
     <published>2026-12-06T00:12:25Z</published>
     <updated>2026-12-06T00:12:25Z</updated>
     <summary>Update your Plaid integration to use processor tokens instead of Stripe bank account tokens.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:12774577814498517666</id>
-    <title>Use a Stripe API key with Metronome</title>
-    <link href="https://docs.stripe.com/billing/secret-keys" />
-    <published>2026-12-06T00:12:25Z</published>
-    <updated>2026-12-06T00:12:25Z</updated>
-    <summary>Authenticate Metronome API requests using your existing Stripe secret key. · Before you begin · Choose a sandbox key · Make a request · Go live · See also.</summary>
   </entry>
 </feed>
