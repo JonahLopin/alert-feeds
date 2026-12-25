@@ -2,8 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:stripe-help</id>
   <title>Stripe help (site:docs.stripe.com)</title>
-  <updated>2026-12-25T02:38:19Z</updated>
+  <updated>2026-12-25T16:49:30Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/stripe-help.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:5828570576785798668</id>
+    <title>stripe completion [--shell &lt;platform&gt;] - Stripe CLI Reference</title>
+    <link href="https://docs.stripe.com/cli/completion?__hsfp=2323581667&amp;__hssc=106715356.1.1668211200419&amp;__hstc=106715356.2af3f924a8d9f62fbbee3a8b127f2354.1668211200416.1668211200417.1668211200418.1&amp;__wpdm_view_count=1052e89f97" />
+    <published>2026-12-25T16:49:30Z</published>
+    <updated>2026-12-25T16:49:30Z</updated>
+    <summary>The Stripe CLI supports command autocompletion for Bash, fish, and zsh, on macOS and Linux. This command creates a new shell completion script, ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:5425492774482366998</id>
+    <title>The Activity Log object | Stripe API Reference</title>
+    <link href="https://docs.stripe.com/api/v2/iam/activity-logs/object?api-version=2026-12-16.preview" />
+    <published>2026-12-25T16:49:30Z</published>
+    <updated>2026-12-25T16:49:30Z</updated>
+    <summary>actor.api_keynullable object. Set when the actor is an API key. Hide child attributes ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:15716182652311517368</id>
+    <title>stripe feedback [flags] - Stripe CLI Reference</title>
+    <link href="https://docs.stripe.com/cli/feedback?__hsfp=2324370431&amp;__hssc=64884208.1.1754784000273&amp;__hstc=64884208.2f3f33a24b44870ec4a577029c49e44b.1754784000270.1754784000271.1754784000272.1" />
+    <published>2026-12-25T16:49:30Z</published>
+    <updated>2026-12-25T16:49:30Z</updated>
+    <summary>Share feedback on any part of Stripe, such as the docs, APIs, the Dashboard, or the CLI, directly from your terminal. The command uses your CLI ...</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:15542309545261410269</id>
     <title>update the Stripe CLI</title>
@@ -779,29 +803,5 @@
     <published>2026-12-06T00:12:25Z</published>
     <updated>2026-12-06T00:12:25Z</updated>
     <summary>Authenticate Metronome API requests using your existing Stripe secret key. · Before you begin · Choose a sandbox key · Make a request · Go live · See also.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:11776459055914989165</id>
-    <title>User affinity | Stripe Documentation</title>
-    <link href="https://docs.stripe.com/signals/growth-signals/user-affinity" />
-    <published>2026-12-06T00:12:25Z</published>
-    <updated>2026-12-06T00:12:25Z</updated>
-    <summary>The user_affinity signal estimates how favorably a US-based Link customer views the products and services your business offers (their “affinity” ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:9999654419663251258</id>
-    <title>Payment compliance and security | Stripe Documentation</title>
-    <link href="https://docs.stripe.com/payments/compliance-and-security" />
-    <published>2026-12-04T09:05:47Z</published>
-    <updated>2026-12-04T09:05:47Z</updated>
-    <summary>Find guides to Strong Customer Authentication, 3D Secure integrations and exemptions, card network authentication results, ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:9906894717758655181</id>
-    <title>Search records - Stripe Documentation</title>
-    <link href="https://docs.stripe.com/custom-objects/search" />
-    <published>2026-12-03T16:51:23Z</published>
-    <updated>2026-12-03T16:51:23Z</updated>
-    <summary>Search, filter, and sort custom object records for a selected schema version with operators tailored to different field types.</summary>
   </entry>
 </feed>
