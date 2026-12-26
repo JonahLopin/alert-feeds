@@ -2,8 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:sap-financial-management-press</id>
   <title>SAP Financial Management press (site:news.sap.com)</title>
-  <updated>2026-12-24T09:49:44Z</updated>
+  <updated>2026-12-26T23:22:56Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/sap-financial-management-press.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:3772494274699728911</id>
+    <title>cloud software - SAP News Center</title>
+    <link href="https://news.sap.com/australia/tag/cloud-software/" />
+    <published>2026-12-26T23:22:56Z</published>
+    <updated>2026-12-26T23:22:56Z</updated>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:3214660548224933939</id>
+    <title>Conversations with women in the Office - SAP Japan プレスルーム</title>
+    <link href="https://news.sap.com/japan/2026/12/hrconference_2026-3/conversations-with-women-in-the-office/" />
+    <published>2026-12-26T23:22:56Z</published>
+    <updated>2026-12-26T23:22:56Z</updated>
+    <summary>SAP のすべての領域を見る. ラーニングとサポート. ラーニングと認定資格 · サポート · ドキュメント · コミュニティ. SAP について.</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:11194426642916430007</id>
     <title>https://news.sap.com/wp-admin/*</title>
@@ -782,21 +797,5 @@
     <published>2026-11-12T00:43:25Z</published>
     <updated>2026-11-12T00:43:25Z</updated>
     <summary>SAP and VF Corporation opened an innovation space that explore how AI-enabled, end-to-end processes can enhance the retail experience.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:14468979545333059938</id>
-    <title>AI shopping_285388_iStock-598552452 - SAP Norge Nyheter</title>
-    <link href="https://news.sap.com/norway/2026/11/generasjon-z-omfavner-ai-shopping-men-merkevarer-ma-gjore-seg-fortjent-til-retten-til-a-automatisere/ai-shopping_285388_istock-598552452/" />
-    <published>2026-11-12T00:43:25Z</published>
-    <updated>2026-11-12T00:43:25Z</updated>
-    <summary>This site uses cookies and related technologies, as described in our Cookie Statement, for purposes that may include site operation, analytics, ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:14069485791951201172</id>
-    <title>ABAP Platform Becoming an Enterprise-Grade Execution Backbone for Agentic AI</title>
-    <link href="https://news.sap.com/2026/11/abap-platform-becoming-enterprise-grade-execution-backbone-agentic-ai/" />
-    <published>2026-11-12T00:43:25Z</published>
-    <updated>2026-11-12T00:43:25Z</updated>
-    <summary>Find out how ABAP platform is transforming the way enterprises leverage agentic AI with insights from SAP's Sonja Liénard. Read more.</summary>
   </entry>
 </feed>
