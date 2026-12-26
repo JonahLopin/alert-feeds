@@ -2,8 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:stripe-help</id>
   <title>Stripe help (site:docs.stripe.com)</title>
-  <updated>2026-12-26T02:01:22Z</updated>
+  <updated>2026-12-26T08:45:46Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/stripe-help.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:3205208043317556772</id>
+    <title>The Trial Offer object | Stripe API Reference</title>
+    <link href="https://docs.stripe.com/api/product-catalog/trial-offer/object?api-version=2026-07-29.preview" />
+    <published>2026-12-26T08:45:46Z</published>
+    <updated>2026-12-26T08:45:46Z</updated>
+    <summary>duration.relativenullable object. The relative duration type describes the duration of the trial offer in terms of iterations of the price's interval.</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:10784861724226550034</id>
     <title>View your Stripe pricing in the Dashboard</title>
@@ -795,13 +803,5 @@
     <published>2026-12-06T00:12:25Z</published>
     <updated>2026-12-06T00:12:25Z</updated>
     <summary>Import CSV, TSV, JSON, and JSON Lines files from a Google Cloud Storage bucket by granting Stripe read access. Stripe checks for files to import ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:1660910899281810766</id>
-    <title>Handle duplicate snapshot and thin events - Stripe Documentation</title>
-    <link href="https://docs.stripe.com/webhooks/thin-event-idempotency" />
-    <published>2026-12-06T00:12:25Z</published>
-    <updated>2026-12-06T00:12:25Z</updated>
-    <summary>Example handlers that deduplicate a snapshot event and its thin event with one shared key, plus one SQLite table you can replace with your own ...</summary>
   </entry>
 </feed>
