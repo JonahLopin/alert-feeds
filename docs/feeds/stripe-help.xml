@@ -2,8 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:stripe-help</id>
   <title>Stripe help (site:docs.stripe.com)</title>
-  <updated>2026-12-25T21:48:59Z</updated>
+  <updated>2026-12-26T02:01:22Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/stripe-help.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:10784861724226550034</id>
+    <title>View your Stripe pricing in the Dashboard</title>
+    <link href="https://docs.stripe.com/get-started/account/plans-and-fees/pricing" />
+    <published>2026-12-26T02:01:22Z</published>
+    <updated>2026-12-26T02:01:22Z</updated>
+    <summary>Learn how to review account and organization pricing in the Stripe Dashboard and find fees that Stripe charged.</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:12641211932916281003</id>
     <title>stripe reauth - cli</title>
@@ -795,13 +803,5 @@
     <published>2026-12-06T00:12:25Z</published>
     <updated>2026-12-06T00:12:25Z</updated>
     <summary>Example handlers that deduplicate a snapshot event and its thin event with one shared key, plus one SQLite table you can replace with your own ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:15259432713762120282</id>
-    <title>Switch to Plaid processor tokens - Stripe Documentation</title>
-    <link href="https://docs.stripe.com/payments/ach-direct-debit/plaid-processor-token-migration" />
-    <published>2026-12-06T00:12:25Z</published>
-    <updated>2026-12-06T00:12:25Z</updated>
-    <summary>Update your Plaid integration to use processor tokens instead of Stripe bank account tokens.</summary>
   </entry>
 </feed>
