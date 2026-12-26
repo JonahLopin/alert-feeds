@@ -2,8 +2,24 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:stripe-help</id>
   <title>Stripe help (site:docs.stripe.com)</title>
-  <updated>2026-12-26T08:45:46Z</updated>
+  <updated>2026-12-26T15:30:33Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/stripe-help.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:6258756532021710750</id>
+    <title>Remove a service - Stripe CLI Reference</title>
+    <link href="https://docs.stripe.com/cli/projects/remove?__vid=077d3377-011e-443b-b708-322d425ca1a8" />
+    <published>2026-12-26T15:30:33Z</published>
+    <updated>2026-12-26T15:30:33Z</updated>
+    <summary>This is a destructive operation. It deprovisions and deletes the resource in the provider's system. Back up any data before proceeding.</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:17369392837838665444</id>
+    <title>The Tax Calculation Line Item object | Stripe API Reference</title>
+    <link href="https://docs.stripe.com/api/tax/calculations/line_items/object?api-version=2026-12-16.preview" />
+    <published>2026-12-26T15:30:33Z</published>
+    <updated>2026-12-26T15:30:33Z</updated>
+    <summary>No tax is collected either because you are not registered to collect tax in this jurisdiction, or because the non-taxable product tax code ( ...</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:3205208043317556772</id>
     <title>The Trial Offer object | Stripe API Reference</title>
@@ -787,21 +803,5 @@
     <published>2026-12-06T00:12:25Z</published>
     <updated>2026-12-06T00:12:25Z</updated>
     <summary>The user_buyer_classification signal estimates how likely a US-based Link customer is to be buying on behalf of a business.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:17753286013777236392</id>
-    <title>Manage tax certificates - Stripe Documentation</title>
-    <link href="https://docs.stripe.com/tax/certificates" />
-    <published>2026-12-06T00:12:25Z</published>
-    <updated>2026-12-06T00:12:25Z</updated>
-    <summary>Upload exemption and resale certificates and attach them to customer tax exemptions through the API.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:17238190241221860683</id>
-    <title>Import data from Google Cloud Storage - Stripe Documentation</title>
-    <link href="https://docs.stripe.com/data/import-external-data/connectors/gcs" />
-    <published>2026-12-06T00:12:25Z</published>
-    <updated>2026-12-06T00:12:25Z</updated>
-    <summary>Import CSV, TSV, JSON, and JSON Lines files from a Google Cloud Storage bucket by granting Stripe read access. Stripe checks for files to import ...</summary>
   </entry>
 </feed>

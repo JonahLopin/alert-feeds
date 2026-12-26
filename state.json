@@ -68,12 +68,6 @@
    "summary": "ROSELAND, N.J., July 30, 2015 (GLOBE NEWSWIRE) -- ADP\u00ae (Nasdaq:ADP), a leading global provider of Human Capital Management (HCM) solutions, ...",
    "title": "Press Releases - ADP in the Media"
   },
-  "tag:google.com,2013:googlealerts/feed:1495252642198131930": {
-   "first_seen": "2026-10-27T09:35:55Z",
-   "link": "https://mediacenter.adp.com/press-releases?o=752",
-   "summary": "ROSELAND, NJ -- (Marketwired) -- 11/23/16 -- ADP (NASDAQ: ADP) WHAT: ADP\u00ae will release the November 2016 findings of the ADP National Employment ...",
-   "title": "Press Releases - ADP in the Media"
-  },
   "tag:google.com,2013:googlealerts/feed:15211838776404495061": {
    "first_seen": "2026-12-22T22:44:11Z",
    "link": "https://mediacenter.adp.com/2026-12-22-ADP-National-Employment-Report-Preliminary-Estimate-for-December-5,-2026,1",
@@ -5974,6 +5968,12 @@
    "link": "https://news.bloomberglaw.com/business-and-practice/matt-levines-money-stuff-nvidias-board-had-to-do-something",
    "summary": "Someone once told me that the G in ESG is there to make the numbers work. If you are an environmental investor, sometimes you put environmental ...",
    "title": "Matt Levine's Money Stuff: Nvidia's Board Had to Do Something - Bloomberg Law"
+  },
+  "tag:google.com,2013:googlealerts/feed:5196500036094603116": {
+   "first_seen": "2026-12-26T15:30:33Z",
+   "link": "https://news.bloomberglaw.com/business-and-practice/immigration-reportings-reality-hit-print-bring-a-big-suitcase",
+   "summary": "Seamus Hughes printed out and brought back more than 10,000 pages of records. Photographer: Gary Harki/Bloomberg Law. The sleepy federal courthouse ...",
+   "title": "Immigration Reporting's Reality: Hit Print, Bring a Big Suitcase"
   },
   "tag:google.com,2013:googlealerts/feed:5208667267010492029": {
    "first_seen": "2026-11-09T17:23:10Z",
@@ -11890,6 +11890,12 @@
    "summary": "With the payment request button element, you create a paymentRequest object in your client-side code and provide the total, currency, and customer- ...",
    "title": "Migrate to the Express Checkout Element with Checkout Sessions - Stripe Documentation"
   },
+  "tag:google.com,2013:googlealerts/feed:17369392837838665444": {
+   "first_seen": "2026-12-26T15:30:33Z",
+   "link": "https://docs.stripe.com/api/tax/calculations/line_items/object?api-version=2026-12-16.preview",
+   "summary": "No tax is collected either because you are not registered to collect tax in this jurisdiction, or because the non-taxable product tax code ( ...",
+   "title": "The Tax Calculation Line Item object | Stripe API Reference"
+  },
   "tag:google.com,2013:googlealerts/feed:17405169582201715195": {
    "first_seen": "2026-11-24T15:06:59Z",
    "link": "https://docs.stripe.com/payments/mobile/checkout-sessions/express-checkout-element/accept-a-payment",
@@ -12351,6 +12357,12 @@
    "link": "https://docs.stripe.com/payments/jaywan",
    "summary": "Jaywan is a domestic debit card network in the United Arab Emirates. Stripe supports online payments with Jaywan cards for eligible businesses in the ...",
    "title": "Jaywan | Stripe Documentation"
+  },
+  "tag:google.com,2013:googlealerts/feed:6258756532021710750": {
+   "first_seen": "2026-12-26T15:30:33Z",
+   "link": "https://docs.stripe.com/cli/projects/remove?__vid=077d3377-011e-443b-b708-322d425ca1a8",
+   "summary": "This is a destructive operation. It deprovisions and deletes the resource in the provider's system. Back up any data before proceeding.",
+   "title": "Remove a service - Stripe CLI Reference"
   },
   "tag:google.com,2013:googlealerts/feed:6303201195354843856": {
    "first_seen": "2026-11-04T18:43:24Z",
