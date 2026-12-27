@@ -2,8 +2,40 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:stripe-help</id>
   <title>Stripe help (site:docs.stripe.com)</title>
-  <updated>2026-12-26T19:40:54Z</updated>
+  <updated>2026-12-27T16:47:25Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/stripe-help.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:845803303689484963</id>
+    <title>Open browser shortcuts - Stripe CLI Reference</title>
+    <link href="https://docs.stripe.com/cli/open?__hsfp=358879226&amp;__hssc=235270366.1.1647907200035&amp;__wpdm_view_count=1052e89f97" />
+    <published>2026-12-27T16:47:25Z</published>
+    <updated>2026-12-27T16:47:25Z</updated>
+    <summary>Shortcut to open the Stripe documentation or Dashboard in your browser. Dashboard shortcuts use /test/ URLs by default and ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:16289981587860345056</id>
+    <title>Payment Method Configurations | Stripe API Reference</title>
+    <link href="https://docs.stripe.com/api/payment_method_configurations?api-version=2026-12-16.preview" />
+    <published>2026-12-27T16:47:25Z</published>
+    <updated>2026-12-27T16:47:25Z</updated>
+    <summary>Child configurations apply to payments created on your connected accounts using direct charges, and charges with the on_behalf_of parameter. Child ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:16212366305576040643</id>
+    <title>Acceptable verification documents by country - Stripe Documentation</title>
+    <link href="https://docs.stripe.com/acceptable-verification-documents?country=JP&amp;locale=en-GB" />
+    <published>2026-12-27T16:47:25Z</published>
+    <updated>2026-12-27T16:47:25Z</updated>
+    <summary>Learn which documents Stripe accepts for verification of identity, address, and legal entity. Requirements vary by country, ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:12707201292548682036</id>
+    <title>Initialize a project - Stripe CLI Reference</title>
+    <link href="https://docs.stripe.com/cli/projects/init?__cf_chl_jschl_tk__=pmd_ZcbKh1V_.NLy3o3RnRAJODNZQ23FKF37maqrUbx1IqA-1631738823-0-gqNtZGzNAlCjcnBszQiR" />
+    <published>2026-12-27T16:47:25Z</published>
+    <updated>2026-12-27T16:47:25Z</updated>
+    <summary>Initialize a new Stripe Projects workspace in the current directory. This creates project state files, an AGENTS.md context document for AI agents ...</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:14462217091866158157</id>
     <title>Stripe CLI Reference</title>
@@ -771,37 +803,5 @@
     <published>2026-12-06T16:47:55Z</published>
     <updated>2026-12-06T16:47:55Z</updated>
     <summary>The ID of the Checkout Session. billingAddress nullable object. Billing details of the Customer.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:16402807602352851282</id>
-    <title>CardElement - Stripe JS Reference</title>
-    <link href="https://docs.stripe.com/js/react_stripe_js/elements/other/card_element?__hsfp=2360849794&amp;__hssc=106715356.1.1657929600448&amp;__hstc=106715356.9b372105310aa9088ca8a0fedd073cda.1657929600445.1657929600446.1657929600447.1&amp;__previewId=&amp;__previewld=" />
-    <published>2026-12-06T16:47:55Z</published>
-    <updated>2026-12-06T16:47:55Z</updated>
-    <summary>Applies custom CSS classes to the Element container. options object. Options for creating a card element.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:6083754724592797816</id>
-    <title>Growth signals | Stripe Documentation</title>
-    <link href="https://docs.stripe.com/signals/growth-signals" />
-    <published>2026-12-06T00:12:25Z</published>
-    <updated>2026-12-06T00:12:25Z</updated>
-    <summary>Request user affinity and buyer classification signals, use the results to choose a free trial, and report the outcome to Stripe.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:5234231607792039949</id>
-    <title>Availability and pricing | Stripe Documentation</title>
-    <link href="https://docs.stripe.com/treasury/convert-funds/availability" />
-    <published>2026-12-06T00:12:25Z</published>
-    <updated>2026-12-06T00:12:25Z</updated>
-    <summary>Pricing depends on the currencies you convert from and to. Stripe applies the higher applicable currency conversion rate for the currency pair.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:3963751773635852891</id>
-    <title>Use Plaid processor tokens with ACH Direct Debit - Stripe Documentation</title>
-    <link href="https://docs.stripe.com/payments/ach-direct-debit/plaid-processor-token-integration" />
-    <published>2026-12-06T00:12:25Z</published>
-    <updated>2026-12-06T00:12:25Z</updated>
-    <summary>Learn how to create a Plaid processor token and use it with Stripe APIs to create a US bank account PaymentMethod, confirm a PaymentIntent, ...</summary>
   </entry>
 </feed>
