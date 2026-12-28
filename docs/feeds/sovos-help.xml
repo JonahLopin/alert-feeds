@@ -2,8 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:sovos-help</id>
   <title>Sovos help (site:docs.sovos.com)</title>
-  <updated>2026-12-19T15:46:14Z</updated>
+  <updated>2026-12-28T08:20:29Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/sovos-help.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:7688469798381579901</id>
+    <title>Add a product tax code to an item - Sovos Docs</title>
+    <link href="https://docs.sovos.com/en/tax-determination/netsuite-legacy-tax-connector-for-tax-determination/configure-the-connector/taxes-and-discounts/add-a-product-tax-code-to-an-item" />
+    <published>2026-12-28T08:20:29Z</published>
+    <updated>2026-12-28T08:20:29Z</updated>
+    <summary>Note: The Sovos PTC field will override the item name or number in the tax calculation request to Tax Determination. If the Sovos PTC field is empty, ...</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:6023546891844368651</id>
+    <title>Set up shipping and handling charges - Sovos Docs</title>
+    <link href="https://docs.sovos.com/en/tax-determination/netsuite-legacy-tax-connector-for-tax-determination/configure-the-connector/taxes-and-discounts/set-up-shipping-and-handling-charges" />
+    <published>2026-12-28T08:20:29Z</published>
+    <updated>2026-12-28T08:20:29Z</updated>
+    <summary>The sales tax liability for any shipping and handling charges applied to an item is automatically calculated based on the item line's Ship Via value.</summary>
+  </entry>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:5551517809714202015</id>
+    <title>Create a tax group | Product Documentation Documentation - Sovos Docs</title>
+    <link href="https://docs.sovos.com/en/tax-determination/netsuite-legacy-tax-connector-for-tax-determination/configure-the-connector/taxes-and-discounts/create-a-tax-group" />
+    <published>2026-12-28T08:20:29Z</published>
+    <updated>2026-12-28T08:20:29Z</updated>
+    <summary>Learn how to create a tax group to pair the GST and PST tax codes for a Canadian province.</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:897352188468303251</id>
     <title>Change age check vendor - Sovos Docs</title>
@@ -67,13 +91,5 @@
     <published>2026-11-01T15:22:59Z</published>
     <updated>2026-11-01T15:22:59Z</updated>
     <summary>Add a payment method · Go to your profile, click your name, and select Billing and payments from the dropdown. The Billing and payments option from ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:18164961061220839085</id>
-    <title>Fix XML schema validation errors - Sovos Docs</title>
-    <link href="https://docs.sovos.com/en/1099-reporting/tir-corporate--1099-professional/transmit/transmit-to-the-irs/fix-xml-schema-validation-errors" />
-    <published>2026-10-29T06:14:17Z</published>
-    <updated>2026-10-29T06:14:17Z</updated>
-    <summary>Fix XML schema validation errors · Go to the File Manager page and select two files: the XML transmittal file and the text file ending in ...</summary>
   </entry>
 </feed>

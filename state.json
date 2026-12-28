@@ -6071,6 +6071,12 @@
    "summary": "Lorenz Haselberger joined Milbank as a partner in its tax group in New York, the firm announced Wednesday.",
    "title": "Milbank Adds Haselberger to New York Office as Tax Partner - Bloomberg Law"
   },
+  "tag:google.com,2013:googlealerts/feed:589367054838376758": {
+   "first_seen": "2026-12-28T08:20:29Z",
+   "link": "https://news.bloomberglaw.com/business-and-practice/sheinbaum-amlo-risk-trump-feud-by-standing-with-cuba",
+   "summary": "Mexico's leftist leader and her influential predecessor urged US President Donald Trump to avoid a military confrontation with Cuba as the US ...",
+   "title": "Sheinbaum, AMLO Risk Trump Feud by Standing With Cuba - Bloomberg Law News"
+  },
   "tag:google.com,2013:googlealerts/feed:591122502705690216": {
    "first_seen": "2026-12-23T17:32:18Z",
    "link": "https://news.bloomberglaw.com/business-and-practice/global-wound-care-agrees-to-525-million-false-claims-settlement",
@@ -8864,12 +8870,6 @@
    "link": "https://www.ncrvoyix.com/newsroom/ncr-voyix-promotes-darren-wilson-to-president-and-names-brendan-tansill-president-retail-and-payments",
    "summary": "These appointments strengthen the Company's leadership as it expands adoption of its Voyix Commerce Platform applications and advances its software, ...",
    "title": "NCR Voyix Promotes Darren Wilson to President and Names Brendan Tansill President ..."
-  },
-  "tag:google.com,2013:googlealerts/feed:8749259635489376173": {
-   "first_seen": "2026-10-29T06:36:26Z",
-   "link": "https://www.ncrvoyix.com/newsroom/brusters-real-ice-cream-adopts-aloha-next-by-ncr-voyix-to-modernize-technology-across-its-230-stores",
-   "summary": "Bruster's Bridgewater location in Beaver, PA marks the first restaurant live with Aloha Next, paving the way for an estate-wide rollout.",
-   "title": "Bruster's Real Ice Cream Adopts Aloha Next by NCR Voyix to Modernize Technology Across ..."
   }
  },
  "ryan-press": {
@@ -9546,6 +9546,12 @@
    "link": "https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/",
    "summary": "Advanced Success Plan customers now have access to 17 AI services spanning the full life cycle\u2014from use case selection to value realization.",
    "title": "From AI Adoption to Autonomous Operations: SAP Expands Its Success Plan AI Portfolio"
+  },
+  "tag:google.com,2013:googlealerts/feed:6429671961739106912": {
+   "first_seen": "2026-12-28T08:20:29Z",
+   "link": "https://news.sap.com/topics/customers/page/2/",
+   "summary": "",
+   "title": ""
   },
   "tag:google.com,2013:googlealerts/feed:643158901668921279": {
    "first_seen": "2026-11-13T00:44:52Z",
@@ -10618,12 +10624,6 @@
    "summary": "There are blank certificates for each state in CertManager that you can download and send to your customers to fill out.",
    "title": "Download a blank certificate | Product Documentation Documentation - Sovos Docs"
   },
-  "tag:google.com,2013:googlealerts/feed:18164961061220839085": {
-   "first_seen": "2026-10-29T06:14:17Z",
-   "link": "https://docs.sovos.com/en/1099-reporting/tir-corporate--1099-professional/transmit/transmit-to-the-irs/fix-xml-schema-validation-errors",
-   "summary": "Fix XML schema validation errors \u00b7 Go to the File Manager page and select two files: the XML transmittal file and the text file ending in ...",
-   "title": "Fix XML schema validation errors - Sovos Docs"
-  },
   "tag:google.com,2013:googlealerts/feed:2809279144200914664": {
    "first_seen": "2026-12-19T15:46:14Z",
    "link": "https://docs.sovos.com/en/filing/sales-tax-filing/account-setup/legal-entities/add-a-legal-entity",
@@ -10636,11 +10636,29 @@
    "summary": "How to create a credit memo from an invoice in NetSuite SuiteTax with taxes from Tax Determination. Note: This article is for NetSuite SuiteTax users ...",
    "title": "Create a credit memo from an invoice - Sovos Docs"
   },
+  "tag:google.com,2013:googlealerts/feed:5551517809714202015": {
+   "first_seen": "2026-12-28T08:20:29Z",
+   "link": "https://docs.sovos.com/en/tax-determination/netsuite-legacy-tax-connector-for-tax-determination/configure-the-connector/taxes-and-discounts/create-a-tax-group",
+   "summary": "Learn how to create a tax group to pair the GST and PST tax codes for a Canadian province.",
+   "title": "Create a tax group | Product Documentation Documentation - Sovos Docs"
+  },
+  "tag:google.com,2013:googlealerts/feed:6023546891844368651": {
+   "first_seen": "2026-12-28T08:20:29Z",
+   "link": "https://docs.sovos.com/en/tax-determination/netsuite-legacy-tax-connector-for-tax-determination/configure-the-connector/taxes-and-discounts/set-up-shipping-and-handling-charges",
+   "summary": "The sales tax liability for any shipping and handling charges applied to an item is automatically calculated based on the item line's Ship Via value.",
+   "title": "Set up shipping and handling charges - Sovos Docs"
+  },
   "tag:google.com,2013:googlealerts/feed:6071108579561087441": {
    "first_seen": "2026-11-01T15:22:59Z",
    "link": "https://docs.sovos.com/1099-reporting/tincheck/manage-billing-and-subscription/add-a-payment-method",
    "summary": "Add a payment method \u00b7 Go to your profile, click your name, and select Billing and payments from the dropdown. The Billing and payments option from ...",
    "title": "Add a payment method | Product Documentation Documentation - Sovos Docs"
+  },
+  "tag:google.com,2013:googlealerts/feed:7688469798381579901": {
+   "first_seen": "2026-12-28T08:20:29Z",
+   "link": "https://docs.sovos.com/en/tax-determination/netsuite-legacy-tax-connector-for-tax-determination/configure-the-connector/taxes-and-discounts/add-a-product-tax-code-to-an-item",
+   "summary": "Note: The Sovos PTC field will override the item name or number in the tax calculation request to Tax Determination. If the Sovos PTC field is empty, ...",
+   "title": "Add a product tax code to an item - Sovos Docs"
   },
   "tag:google.com,2013:googlealerts/feed:8506141868145827711": {
    "first_seen": "2026-12-19T15:46:14Z",

@@ -2,8 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:sap-financial-management-press</id>
   <title>SAP Financial Management press (site:news.sap.com)</title>
-  <updated>2026-12-26T23:22:56Z</updated>
+  <updated>2026-12-28T08:20:29Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/sap-financial-management-press.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:6429671961739106912</id>
+    <title>https://news.sap.com/topics/customers/page/2/</title>
+    <link href="https://news.sap.com/topics/customers/page/2/" />
+    <published>2026-12-28T08:20:29Z</published>
+    <updated>2026-12-28T08:20:29Z</updated>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:3772494274699728911</id>
     <title>cloud software - SAP News Center</title>
@@ -789,13 +796,5 @@
     <published>2026-11-12T13:24:10Z</published>
     <updated>2026-11-12T13:24:10Z</updated>
     <summary>Trek Bikes stays ready for peak season with reliable digital commerce and faster issue resolution via SAP Commerce Cloud. Read to learn how.</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:8795581616132164834</id>
-    <title>SAP and VFC Open Intelligent Fashion Store</title>
-    <link href="https://news.sap.com/2026/11/sap-and-vf-corporation-open-intelligent-fashion-store/" />
-    <published>2026-11-12T00:43:25Z</published>
-    <updated>2026-11-12T00:43:25Z</updated>
-    <summary>SAP and VF Corporation opened an innovation space that explore how AI-enabled, end-to-end processes can enhance the retail experience.</summary>
   </entry>
 </feed>
