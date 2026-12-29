@@ -2,8 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:stripe-help</id>
   <title>Stripe help (site:docs.stripe.com)</title>
-  <updated>2026-12-27T21:14:31Z</updated>
+  <updated>2026-12-29T02:35:38Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/stripe-help.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:15233888350783392360</id>
+    <title>Set up Metronome with Stripe</title>
+    <link href="https://docs.stripe.com/billing/set-up-metronome-with-stripe?locale=en-GB" />
+    <published>2026-12-29T02:35:38Z</published>
+    <updated>2026-12-29T02:35:38Z</updated>
+    <summary>Follow a setup checklist for Metronome billing and Stripe payment collection, including configuration for Stripe Subscriptions.</summary>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:5510362038568178059</id>
     <title>Flags - Stripe CLI Reference</title>
@@ -795,13 +803,5 @@
     <published>2026-12-09T01:55:15Z</published>
     <updated>2026-12-09T01:55:15Z</updated>
     <summary>Stripe users can decide to disable the collection of advanced fraud detection risk factors on their own websites and apps. Doing so increases their ...</summary>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:9717215581084366968</id>
-    <title>PaymentMethodMessagingElem...</title>
-    <link href="https://docs.stripe.com/js/react_stripe_js/elements/other/payment_method_messaging_element?__=&amp;__+hssc=87732103.2.1429371502578&amp;__hsfp=3071927421&amp;__hssc=259582869.1.1585612800160&amp;__hstc=259582869.c4a577029c49e44b73bd3bee6fa38565.1585612800157.1585612800158.1585612800159.1&amp;__previewld=" />
-    <published>2026-12-06T16:47:55Z</published>
-    <updated>2026-12-06T16:47:55Z</updated>
-    <summary>PaymentMethodMessagingElement · id string. Sets the DOM id attribute on the rendered Element container. · className string. Applies custom CSS classes ...</summary>
   </entry>
 </feed>
