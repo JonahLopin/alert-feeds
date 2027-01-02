@@ -2,8 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:alert-feeds:shopify-blog</id>
   <title>Shopify blog (site:shopify.com/blog/)</title>
-  <updated>2026-12-27T09:48:22Z</updated>
+  <updated>2027-01-02T10:32:46Z</updated>
   <link rel="self" href="https://jonahlopin.github.io/alert-feeds/feeds/shopify-blog.xml" />
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:9015251104988064379</id>
+    <title>https://www.shopify.com/blog/km-tools-crafting-a-10million-dollar-business?country=us&amp;lang=en</title>
+    <link href="https://www.shopify.com/blog/km-tools-crafting-a-10million-dollar-business?country=us&amp;lang=en" />
+    <published>2027-01-02T10:32:46Z</published>
+    <updated>2027-01-02T10:32:46Z</updated>
+  </entry>
   <entry>
     <id>tag:google.com,2013:googlealerts/feed:8782734943027755595</id>
     <title>Anita Little author &amp; reviewer at Shopify</title>
@@ -775,13 +782,5 @@
     <link href="https://www.shopify.com/blog/topics/conversion?gtm_latency=1&amp;page=2" />
     <published>2026-11-08T22:05:57Z</published>
     <updated>2026-11-08T22:05:57Z</updated>
-  </entry>
-  <entry>
-    <id>tag:google.com,2013:googlealerts/feed:9190592103832889451</id>
-    <title>How To Build a Lead Scoring Template and Automate Scoring (2026) - Shopify</title>
-    <link href="https://www.shopify.com/blog/lead-scoring-template" />
-    <published>2026-11-07T20:23:17Z</published>
-    <updated>2026-11-07T20:23:17Z</updated>
-    <summary>An effective lead scoring template assigns points to prospect qualities and behaviors so your sales team knows which contacts to prioritize.</summary>
   </entry>
 </feed>
